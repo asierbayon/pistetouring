@@ -1,0 +1,204 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/asierbayon/pistetouring/schema/resort.schema.json",
+  "title": "Pistentouren-Atlas CH resort",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "canton",
+    "website",
+    "coordinates",
+    "allowed",
+    "allowed_summary",
+    "allowed_hours",
+    "fee",
+    "fee_summary",
+    "tour_nights",
+    "osm_site_relation_id",
+    "sources",
+    "notes",
+    "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "canton": {
+      "type": "string",
+      "enum": [
+        "AG", "AI", "AR", "BE", "BL", "BS", "FR", "GE", "GL", "GR",
+        "JU", "LU", "NE", "NW", "OW", "SG", "SH", "SO", "SZ", "TG",
+        "TI", "UR", "VD", "VS", "ZG", "ZH"
+      ]
+    },
+    "website": {
+      "type": ["string", "null"],
+      "minLength": 8
+    },
+    "coordinates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lat", "lon", "source_url", "source_note", "license"],
+      "properties": {
+        "lat": { "type": "number", "minimum": 45.8, "maximum": 47.85 },
+        "lon": { "type": "number", "minimum": 5.9, "maximum": 10.5 },
+        "source_url": { "type": "string", "format": "uri", "minLength": 8 },
+        "source_note": { "type": "string", "minLength": 8, "maxLength": 500 },
+        "license": { "type": "string", "enum": ["ODbL", "other"] }
+      }
+    },
+    "allowed": {
+      "type": "string",
+      "enum": ["yes", "no", "restricted", "unknown"]
+    },
+    "allowed_summary": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "allowed_hours": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "fee": {
+      "type": "string",
+      "enum": ["free", "ticket", "unknown"]
+    },
+    "fee_summary": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "tour_nights": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "date",
+          "weekday",
+          "start_time",
+          "end_time",
+          "valid_from",
+          "valid_until",
+          "summary",
+          "source_url"
+        ],
+        "properties": {
+          "date": { "type": ["string", "null"], "format": "date" },
+          "weekday": {
+            "type": ["string", "null"],
+            "enum": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday",
+              "sunday",
+              null
+            ]
+          },
+          "start_time": { "type": ["string", "null"] },
+          "end_time": { "type": ["string", "null"] },
+          "valid_from": { "type": ["string", "null"], "format": "date" },
+          "valid_until": { "type": ["string", "null"], "format": "date" },
+          "summary": { "type": "string", "minLength": 1, "maxLength": 2000 },
+          "source_url": { "type": "string", "format": "uri", "minLength": 8 }
+        }
+      }
+    },
+    "osm_site_relation_id": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url", "title", "accessed", "supports"],
+        "properties": {
+          "url": { "type": "string", "format": "uri", "minLength": 8 },
+          "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+          "accessed": { "type": "string", "format": "date" },
+          "supports": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "name",
+                "canton",
+                "coordinates",
+                "allowed",
+                "hours",
+                "fee",
+                "tour_nights"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 40,
+      "maxLength": 5000
+    },
+    "last_verified": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "allowed": { "const": "unknown" } },
+        "required": ["allowed"]
+      },
+      "then": {
+        "properties": {
+          "allowed_summary": { "type": "null" },
+          "allowed_hours": { "type": "null" }
+        }
+      },
+      "else": {
+        "properties": {
+          "allowed_summary": { "type": "string", "minLength": 1 }
+        },
+        "required": ["allowed_summary"]
+      }
+    },
+    {
+      "if": {
+        "properties": { "fee": { "const": "unknown" } },
+        "required": ["fee"]
+      },
+      "then": {
+        "properties": {
+          "fee_summary": { "type": "null" }
+        }
+      },
+      "else": {
+        "properties": {
+          "fee_summary": { "type": "string", "minLength": 1 }
+        },
+        "required": ["fee_summary"]
+      }
+    }
+  ]
+}

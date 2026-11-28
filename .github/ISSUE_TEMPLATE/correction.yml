@@ -1,0 +1,45 @@
+name: Data correction
+description: Correct one resort field and cite the source page.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A correction needs four things: the resort, the field, the corrected value, and a source URL. Pages from the resort, the lift company, the canton, or a destination organisation qualify. Do not submit a value that the page does not state.
+  - type: input
+    id: resort
+    attributes:
+      label: Resort
+      description: Resort name and file id, for example Flumserberg (flumserberg).
+      placeholder: Flumserberg (flumserberg)
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Field
+      description: The field to correct, for example allowed, allowed_hours, fee, tour_nights, or coordinates.
+    validations:
+      required: true
+  - type: textarea
+    id: corrected
+    attributes:
+      label: Corrected value
+      description: The value that should be stored. Quote the page rather than paraphrasing beyond what it says.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: Official page that states the corrected value.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Optional season label or anything the page leaves unstated.
+    validations:
+      required: false

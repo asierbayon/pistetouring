@@ -1,0 +1,20 @@
+{
+  "name": "pistetouring",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open dataset and static atlas of piste-touring rules at Swiss ski resorts.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "test": "node --test scripts/test.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "yaml": "2.9.1"
+  }
+}
