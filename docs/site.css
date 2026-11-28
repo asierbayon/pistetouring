@@ -1,68 +1,235 @@
 :root {
   color: #1c2430;
-  background: #f4f7f5;
-  font-family: "Iowan Old Style", Palatino, Georgia, serif;
+  background: #e7eee9;
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
-  margin: 0 auto;
-  max-width: 46rem;
-  padding: 1.5rem 1rem 3rem;
-  line-height: 1.5;
+  margin: 0;
 }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+input:focus-visible {
   outline: 3px solid #0b6e4f;
   outline-offset: 2px;
+}
+
+.skip {
+  position: absolute;
+  left: 0.5rem;
+  top: 0.5rem;
+  z-index: 1000;
+  transform: translateY(-150%);
+  background: #fff;
+  padding: 0.4rem 0.7rem;
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: minmax(18rem, 24rem) 1fr;
+  min-height: 100vh;
+}
+
+.panel {
+  background: #f7faf8;
+  border-right: 1px solid #d5e0d8;
+  max-height: 100vh;
+  overflow: auto;
+  padding: 1rem 1rem 2rem;
+}
+
+.stage {
+  display: grid;
+  grid-template-rows: minmax(16rem, 1fr) auto;
+  min-height: 100vh;
+}
+
+#map {
+  min-height: 16rem;
+  background: #d5ddd8;
 }
 
 .eyebrow {
   margin: 0;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-family: "Segoe UI", sans-serif;
   font-size: 0.75rem;
   color: #3d4c5c;
 }
 
 h1 {
-  margin: 0.2rem 0 0.6rem;
-  font-size: 2rem;
+  margin: 0.15rem 0 0.4rem;
+  font-size: 1.55rem;
+}
+
+h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+
+fieldset {
+  border: 1px solid #d5e0d8;
+  margin: 0.7rem 0;
+  padding: 0.45rem 0.7rem 0.6rem;
+}
+
+legend {
+  font-weight: 650;
+  padding: 0 0.2rem;
+}
+
+label {
+  display: flex;
+  gap: 0.4rem;
+  align-items: flex-start;
+  margin: 0.2rem 0;
+}
+
+.language {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.8rem;
+  align-items: center;
+  margin: 0.6rem 0;
+}
+
+.language label {
+  margin: 0;
+}
+
+.search {
+  display: block;
+}
+
+.search input {
+  display: block;
+  width: 100%;
+  margin-top: 0.25rem;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid #9aaba0;
+  border-radius: 0.25rem;
+  font: inherit;
+}
+
+.legend ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.8rem;
+}
+
+.swatch {
+  display: inline-block;
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px #1c2430;
+  vertical-align: -0.1rem;
+}
+
+.allowed-yes {
+  background: #1b7f4e;
+}
+
+.allowed-restricted {
+  background: #c47b00;
+}
+
+.allowed-no {
+  background: #b42318;
+}
+
+.allowed-unknown {
+  background: #5c6b7a;
+}
+
+#atlas-status,
+.empty {
+  font-weight: 650;
+}
+
+.empty {
+  background: #fff6e8;
+  border: 1px solid #e2c48a;
+  padding: 0.55rem 0.7rem;
+}
+
+#resort-list {
+  list-style: none;
+  margin: 0.4rem 0 0.8rem;
+  padding: 0;
+}
+
+.resort-button {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  background: #fff;
+  border: 1px solid #d5e0d8;
+  border-left: 0.4rem solid #5c6b7a;
+  border-radius: 0.3rem;
+  padding: 0.4rem 0.55rem;
+  margin: 0 0 0.35rem;
+  cursor: pointer;
+}
+
+.resort-button.is-selected {
+  border-color: #0b6e4f;
+  background: #e7f5ee;
+}
+
+.resort-button .meta {
+  display: block;
+  color: #3d4c5c;
+  font-size: 0.85rem;
 }
 
 .downloads {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem 1rem;
-  margin: 1rem 0;
-  font-family: "Segoe UI", sans-serif;
+  gap: 0.6rem 0.9rem;
+  margin: 0.8rem 0;
 }
 
-.resort {
+footer p,
+.banner p {
+  margin: 0.4rem 0;
+}
+
+#resort-detail {
   background: #fff;
-  border: 1px solid #d5ddd8;
-  border-radius: 0.4rem;
-  padding: 0.9rem 1rem;
-  margin: 0.75rem 0;
+  border-top: 1px solid #d5e0d8;
+  max-height: 42vh;
+  overflow: auto;
+  padding: 0.8rem 1rem 1.2rem;
 }
 
-.resort h2 {
-  margin: 0 0 0.4rem;
+#resort-detail h2 {
   font-size: 1.25rem;
 }
 
 dl {
   display: grid;
-  grid-template-columns: 8rem 1fr;
-  gap: 0.2rem 0.6rem;
-  margin: 0;
+  grid-template-columns: 9rem 1fr;
+  gap: 0.25rem 0.6rem;
+  margin: 0.4rem 0 0.8rem;
 }
 
 dt {
-  font-family: "Segoe UI", sans-serif;
-  font-size: 0.85rem;
-  color: #3d4c5c;
+  font-weight: 650;
 }
 
 dd {
@@ -71,19 +238,46 @@ dd {
 
 .badge {
   display: inline-block;
-  padding: 0.05rem 0.4rem;
-  border-radius: 0.25rem;
-  font-family: "Segoe UI", sans-serif;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
   font-size: 0.85rem;
 }
 
-.allowed-yes { background: #d9f2e4; color: #0d4f32; }
-.allowed-restricted { background: #ffe8c2; color: #6a3d00; }
-.allowed-no { background: #f8d6d6; color: #6d1a1a; }
-.allowed-unknown { background: #e7edf2; color: #1f2a33; }
+.night,
+.sources {
+  margin: 0.3rem 0 0.7rem;
+  padding-left: 1.1rem;
+}
 
-footer {
-  margin-top: 2rem;
+.placeholder {
   color: #3d4c5c;
-  font-size: 0.9rem;
+}
+
+@media (max-width: 800px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+
+  .panel,
+  .stage {
+    max-height: none;
+    min-height: 0;
+  }
+
+  .stage {
+    min-height: 70vh;
+  }
+
+  #map {
+    min-height: 55vh;
+  }
+
+  #resort-detail {
+    max-height: none;
+  }
+
+  dl {
+    grid-template-columns: 1fr;
+  }
 }

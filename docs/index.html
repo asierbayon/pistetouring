@@ -4,29 +4,76 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Pistentouren-Atlas CH</title>
+    <meta name="description" content="Open records of uphill skiing on piste at Swiss ski resorts. Unknown means a cited page does not state the fact.">
+    <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
     <link rel="stylesheet" href="site.css">
   </head>
   <body>
-    <header class="banner">
-      <p class="eyebrow">Switzerland</p>
-      <h1>Pistentouren-Atlas CH</h1>
-      <p>Open records of uphill skiing on piste. A value is stored only when a cited page states it. Unknown means the page does not say, not that the resort forbids or allows the activity.</p>
-      <p lang="de">Offene Angaben zum Aufsteigen auf Schweizer Skipisten. Was eine zitierte Seite nicht sagt, bleibt unbekannt.</p>
-    </header>
-    <main>
-      <nav class="downloads" aria-label="Dataset downloads">
-        <a href="data/resorts.json">JSON</a>
-        <a href="data/resorts.geojson">Resort GeoJSON</a>
-        <a href="data/ascent-routes.geojson">OSM ascent routes (ODbL)</a>
-        <a href="data/tour-nights.ics">Tour-night calendar</a>
-        <a href="data/stats.json">Counts</a>
-      </nav>
-      <p id="atlas-status" role="status">Loading the dataset.</p>
-      <div id="resort-list"></div>
-    </main>
-    <footer>
-      <p>Resort facts: CC BY 4.0. OpenStreetMap geometries: © OpenStreetMap contributors, ODbL, not CC BY 4.0. This is not a live piste report.</p>
-    </footer>
+    <a class="skip" href="#resort-detail">Skip to resort detail</a>
+    <div class="app">
+      <aside class="panel" aria-label="Resort filters and list">
+        <header class="banner">
+          <p class="eyebrow">Switzerland</p>
+          <h1>Pistentouren-Atlas</h1>
+          <p data-i18n="intro">Open records of uphill skiing on piste. A value is stored only when a cited page states it. Unknown means the page does not say.</p>
+        </header>
+        <form id="filters">
+          <div class="language" role="radiogroup" aria-labelledby="language-label">
+            <span id="language-label" data-i18n="language">Language</span>
+            <label><input type="radio" name="language" value="en" checked> English</label>
+            <label><input type="radio" name="language" value="de"> Deutsch</label>
+          </div>
+          <label class="search" for="name-query">
+            <span data-i18n="search">Name or canton</span>
+            <input id="name-query" type="search" autocomplete="off">
+          </label>
+          <fieldset>
+            <legend data-i18n="allowedLegend">Allowed on piste</legend>
+            <label><input type="checkbox" name="allowed" value="yes" checked> <span data-i18n="yes">Yes</span></label>
+            <label><input type="checkbox" name="allowed" value="restricted" checked> <span data-i18n="restricted">Restricted</span></label>
+            <label><input type="checkbox" name="allowed" value="no" checked> <span data-i18n="no">No</span></label>
+            <label><input type="checkbox" name="allowed" value="unknown" checked> <span data-i18n="unknown">Unknown</span></label>
+          </fieldset>
+          <fieldset>
+            <legend data-i18n="nightsLegend">Tour nights</legend>
+            <label><input type="checkbox" name="nights" value="yes" checked> <span data-i18n="hasNight">Has a sourced tour night</span></label>
+            <label><input type="checkbox" name="nights" value="no" checked> <span data-i18n="noNight">No sourced tour night</span></label>
+          </fieldset>
+          <fieldset>
+            <legend data-i18n="feeLegend">Fee</legend>
+            <label><input type="checkbox" name="fee" value="free" checked> <span data-i18n="free">Free</span></label>
+            <label><input type="checkbox" name="fee" value="ticket" checked> <span data-i18n="ticket">Ticket required</span></label>
+            <label><input type="checkbox" name="fee" value="unknown" checked> <span data-i18n="unknown">Unknown</span></label>
+          </fieldset>
+        </form>
+        <div class="legend" aria-labelledby="legend-title">
+          <h2 id="legend-title" data-i18n="legend">Legend</h2>
+          <ul>
+            <li><span class="swatch allowed-yes"></span> <span data-i18n="yes">Yes</span></li>
+            <li><span class="swatch allowed-restricted"></span> <span data-i18n="restricted">Restricted</span></li>
+            <li><span class="swatch allowed-no"></span> <span data-i18n="no">No</span></li>
+            <li><span class="swatch allowed-unknown"></span> <span data-i18n="unknown">Unknown</span></li>
+          </ul>
+        </div>
+        <p id="atlas-status" role="status"></p>
+        <p id="empty-state" class="empty" hidden></p>
+        <ul id="resort-list"></ul>
+        <nav class="downloads" aria-label="Dataset downloads">
+          <a href="data/resorts.json">JSON</a>
+          <a href="data/resorts.geojson">GeoJSON</a>
+          <a href="data/ascent-routes.geojson">OSM routes</a>
+          <a href="data/tour-nights.ics">iCal</a>
+        </nav>
+        <footer>
+          <p data-i18n="license">Resort facts: CC BY 4.0. OpenStreetMap geometries: © OpenStreetMap contributors, ODbL, not CC BY 4.0. Map tiles © OpenStreetMap contributors. Leaflet 1.9.4 is vendored under the BSD 2-Clause license. This is not a live piste report.</p>
+        </footer>
+      </aside>
+      <div class="stage">
+        <div id="map" role="region" aria-label="Map of Swiss ski resorts"></div>
+        <section id="resort-detail" aria-live="polite" tabindex="-1"></section>
+      </div>
+    </div>
+    <script src="vendor/leaflet/leaflet.js"></script>
     <script src="data/atlas.js"></script>
     <script src="site.js"></script>
   </body>
