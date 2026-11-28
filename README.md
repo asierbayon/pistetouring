@@ -87,8 +87,32 @@ This is context for readers, not a per-resort rule.
 
 ## Kurzfassung (Deutsch)
 
-Der Pistentouren-Atlas CH sammelt Regeln zum Aufsteigen auf Pisten in Schweizer Skigebieten: ob es erlaubt, eingeschränkt oder untersagt ist, zu welchen Zeiten, ob eine Tourennacht publiziert ist und ob ein Ticket nötig ist. Jede konkrete Angabe hat eine Quellen-URL. Steht die Aussage nicht auf einer Seite des Skigebiets, der Bergbahn, des Kantons oder einer Destinationsorganisation, bleibt das Feld `unknown`. Die Aufstiegslinien stammen aus OpenStreetMap (`piste:type=skitour`) und unterstehen der ODbL; für diese Geometrien gilt nicht CC BY 4.0. Korrekturen sind Pull Requests oder Issues mit Skigebiet, Feld, korrigiertem Wert und Quellenlink. Die nationalen Hinweise von Seilbahnen Schweiz, SAC und BFU sind Kontext und ersetzen keine gebietseigene Regel.
+Der Pistentouren-Atlas CH sammelt Regeln zum Aufsteigen auf Pisten in Schweizer Skigebieten: ob es erlaubt, eingeschränkt oder untersagt ist, zu welchen Zeiten, ob eine Tourennacht publiziert ist und ob ein Ticket nötig ist. Jede konkrete Angabe hat eine Quellen-URL. Steht die Aussage nicht auf einer Seite des Skigebiets, der Bergbahn, des Kantons oder einer Destinationsorganisation, bleibt das Feld `unknown`. Die Aufstiegslinien stammen aus OpenStreetMap (`piste:type=skitour`) und unterstehen der ODbL; für diese Geometrien gilt nicht CC BY 4.0. Korrekturen sind Pull Requests oder Issues mit Skigebiet, Feld, korrigiertem Wert und Quellenlink. Die nationalen Hinweise von Seilbahnen Schweiz, SAC und BFU sind Kontext und ersetzen keine gebietseigene Regel. Das Abendprogramm von La Gruyère Tourisme ist auf der Seite als «Programm für Winter 2025/2026» bezeichnet und war am 2026-11-28 noch online; es ist kein veröffentlichter Kalender für 2026/27. Die Karte filtert nach Erlaubnis, Tourenabend und Gebühr und zeigt unbekannte Gebiete, bis man sie abwählt.
+
+## Coverage and limits
+
+`docs/data/stats.json` is the count to trust after a build. On 2026-11-28 it reports 73 resorts: `allowed` is `restricted` for 20, `no` for 1, `yes` for 0, and `unknown` for 52. Nineteen resorts have at least one sourced tour night. One resort states that its published tour piste is free. No opened page stated a mandatory ticket, so `fee` is `unknown` for the other 72. Four resorts have at least one linked ascent line (6 lines in total). The route file holds 495 OpenStreetMap `piste:type=skitour` features; the rest have an empty `resort_ids` list.
+
+Cantons in the sample: Valais, Bern, Fribourg, Vaud, Uri, Schwyz, Obwalden, Nidwalden, Lucerne, Glarus, St. Gallen, Appenzell Innerrhoden, Graubünden, and Ticino. No Neuchâtel or Jura area had a `site=piste` centre that this extract placed confidently in that canton. Sainte-Croix / Les Rasses is in Vaud.
+
+Limits that are easy to miss:
+
+- `unknown` is a gap, not a permission and not a ban. National guidance was not copied onto those resorts.
+- `restricted` means the cited page names a piste, a time window, or an evening exception. It does not mean every other piste was checked.
+- La Gruyère Tourisme labels its evening list "Programm für Winter 2025/2026". The page was still online on 2026-11-28 and does not publish 2026/27 dates. Charmey's own FAQ, opened the same day, forbids piste ascent by day and by night, so those Charmey evenings are not stored.
+- Anzère publishes Wednesdays 16:00–22:00 from 23 December 2026 through 17 March 2027. Arosa Lenzerheide publishes Tuesdays from 16:00, listed as five hours, from 22 December 2026 through 2 March 2027, and says that piste is free. Other weekday nights have no season start or end. The calendar anchors such a night to the first matching weekday on or after `last_verified`. That anchor is not an announced opening, and the feed has no `UNTIL` when the page gives no end date.
+- Braunwald names selected evenings on pistes 1 and 9, 19:00–21:30, without listing the dates, so it has no calendar event.
+- The Villars-Gryon-Diablerets page says pistes are closed outside operating hours and has a night-tour heading. The text retrieved on 2026-11-28 had no weekday or clock time, so Villars stays `unknown` and has no tour night.
+- The 2026-11-28 `site=piste` extract has no relation for several large areas, including Zermatt, Verbier, Andermatt, Adelboden, Villars, and Disentis. Those records use a Nominatim place or station centroid and are not linked to ascent lines. A line is never attached by proximity.
+- The Silvretta Arena Ischgl/Samnaun `site=piste` centre from that extract falls in Tyrol, so it is not used as a Swiss coordinate and its ways are not linked to Samnaun.
+- Coordinates are map centres from that day, not surveyed piste entrances. Rules change every season. This is not a live piste report.
 
 ## Site
 
-The static site belongs in `docs/` and needs no server and no database. GitHub Pages should serve the `docs/` folder on branch `main`. On Vercel, set the project root directory to `docs`, with no build command and no install command.
+The site in `docs/` is static: no server, no database, no account. Open `docs/index.html` directly, or from the repository root run `python3 -m http.server` and open `/docs/`. Resort data is in `docs/data/atlas.js`, so the page does not need a backend. Map tiles load from OpenStreetMap and need a network connection.
+
+The map filters by allowed status, whether a sourced tour night exists, and fee (`free`, `ticket`, `unknown`). All filters start selected, so unknown resorts stay visible. Clearing every box shows an empty state. Choosing a resort opens its fields, sources, and last-verified date, and draws linked ascent lines. Leaflet 1.9.4 is vendored in `docs/vendor/leaflet/` under the BSD 2-Clause license.
+
+GitHub Pages is not enabled on this repository. The token available here cannot create the Pages site (the API returned HTTP 403). To publish it: Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch `main`, folder `/docs`. After that save, GitHub serves the site at `https://asierbayon.github.io/pistetouring/`.
+
+On Vercel, set the project root directory to `docs`, with no build command and no install command.
