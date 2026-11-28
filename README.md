@@ -36,7 +36,7 @@ A tour night needs a `date` or a `weekday`, plus the `source_url` of a page that
 
 Ascent lines are not written by hand and are not stored in the YAML. `osm_site_relation_id` is the link to OpenStreetMap ways tagged `piste:type=skitour`. Those geometries stay in their own file so the ODbL part is separate from the CC BY 4.0 facts.
 
-## Validate
+## Validate and build
 
 Node.js 22 or newer:
 
@@ -44,9 +44,23 @@ Node.js 22 or newer:
 npm ci
 npm test
 npm run validate
+npm run build
 ```
 
-`npm test` checks that a resort without `sources` fails the schema. `npm run validate` checks every file in `data/resorts/`.
+`npm test` checks that a resort without `sources` fails the schema, that the iCal feed keeps only tour nights with a source URL and a date or weekday, and that a second build matches the first. `npm run validate` checks every file in `data/resorts/`.
+
+`npm run build` writes:
+
+- `docs/data/resorts.json` — resort records
+- `docs/data/resorts.geojson` — one point per resort, with `coordinate_license` on each feature
+- `docs/data/ascent-routes.geojson` — OpenStreetMap `piste:type=skitour` lines (ODbL)
+- `docs/data/tour-nights.ics` — sourced tour nights only
+- `docs/data/stats.json` — counts
+- `docs/data/atlas.js` — the same data for the static page, including when the page is opened without a server
+
+CI runs the build and fails if those files differ from the commit.
+
+The Overpass extract used for ascent lines is `data/overpass/sites-and-skitour.json`, retrieved with `data/overpass/sites-and-skitour.overpassql`. `node scripts/fetch-overpass.js` repeats that single query with a timeout and a User-Agent naming this project. If the cache is missing, the route file is empty. Lines are never drawn by hand. A line is linked to a resort only when the way is a member of that resort's `osm_site_relation_id`, not because it is nearby.
 
 ## Contributing a correction
 

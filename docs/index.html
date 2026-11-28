@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pistentouren-Atlas CH</title>
+    <link rel="stylesheet" href="site.css">
+  </head>
+  <body>
+    <header class="banner">
+      <p class="eyebrow">Switzerland</p>
+      <h1>Pistentouren-Atlas CH</h1>
+      <p>Open records of uphill skiing on piste. A value is stored only when a cited page states it. Unknown means the page does not say, not that the resort forbids or allows the activity.</p>
+      <p lang="de">Offene Angaben zum Aufsteigen auf Schweizer Skipisten. Was eine zitierte Seite nicht sagt, bleibt unbekannt.</p>
+    </header>
+    <main>
+      <nav class="downloads" aria-label="Dataset downloads">
+        <a href="data/resorts.json">JSON</a>
+        <a href="data/resorts.geojson">Resort GeoJSON</a>
+        <a href="data/ascent-routes.geojson">OSM ascent routes (ODbL)</a>
+        <a href="data/tour-nights.ics">Tour-night calendar</a>
+        <a href="data/stats.json">Counts</a>
+      </nav>
+      <p id="atlas-status" role="status">Loading the dataset.</p>
+      <div id="resort-list"></div>
+    </main>
+    <footer>
+      <p>Resort facts: CC BY 4.0. OpenStreetMap geometries: © OpenStreetMap contributors, ODbL, not CC BY 4.0. This is not a live piste report.</p>
+    </footer>
+    <script src="data/atlas.js"></script>
+    <script src="site.js"></script>
+  </body>
+</html>

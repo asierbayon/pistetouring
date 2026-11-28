@@ -28,3 +28,9 @@ jobs:
 
       - name: Validate resort files
         run: npm run validate
+
+      - name: Build dataset and site data
+        run: npm run build
+
+      - name: Fail if committed build outputs are stale
+        run: test -z "$(git status --porcelain)"

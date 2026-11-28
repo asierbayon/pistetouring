@@ -1,0 +1,9 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pistentouren-Atlas CH resorts",
+  "license": {
+    "facts": "CC BY 4.0",
+    "geometries": "Each point uses coordinate_license. ODbL means the point geometry is © OpenStreetMap contributors and is not CC BY 4.0."
+  },
+  "features": []
+}

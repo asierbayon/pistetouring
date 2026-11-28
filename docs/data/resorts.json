@@ -1,0 +1,8 @@
+{
+  "name": "Pistentouren-Atlas CH",
+  "license": {
+    "facts": "CC BY 4.0",
+    "openstreetmap": "Coordinates taken from OpenStreetMap and all ascent geometries are © OpenStreetMap contributors, ODbL 1.0, and are not CC BY 4.0."
+  },
+  "resorts": []
+}
