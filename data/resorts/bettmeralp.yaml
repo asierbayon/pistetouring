@@ -1,0 +1,31 @@
+id: bettmeralp
+name: Bettmeralp
+canton: VS
+website: null
+coordinates:
+  lat: 46.3905924
+  lon: 8.0627954
+  source_url: https://nominatim.openstreetmap.org/search?q=Bettmeralp&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for Bettmeralp on 2026-11-28 returned OpenStreetMap relation 3411183 (administrative). This is the municipality centroid, not a piste-site centre. No Aletsch Arena site=piste relation was in the 2026-11-28 extract.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Bettmeralp&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "Bettmeralp"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.3905924&lon=8.0627954&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort. The coordinate is the OpenStreetMap place returned by the cited Nominatim search (village, municipality, or station), not a piste-site centre. No site=piste relation from the 2026-11-28 Overpass extract was tied to this record, so no ascent line is linked.
+last_verified: 2026-11-28

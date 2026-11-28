@@ -1,0 +1,54 @@
+id: verbier
+name: Verbier
+canton: VS
+website: null
+coordinates:
+  lat: 46.0961011
+  lon: 7.2286765
+  source_url: https://nominatim.openstreetmap.org/search?q=Verbier&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for Verbier on 2026-11-28 returned OpenStreetMap node 310532759 (village). This is the village centroid, not a piste-site centre.
+  license: ODbL
+allowed: restricted
+allowed_summary: "Valais tourism says seven secured pistes (touring tracks) are available in Verbier, Val de Bagnes, and La Tzoumaz, and that the Savoleyres sector and Restaurant Savoleyres are open from January every Wednesday until 21:00 for night ski tours. The same page also shows an unexplained information field 'Pisten: 8'."
+allowed_hours: From January, Wednesdays until 21:00 in the Savoleyres sector. The page does not name the year or the January start date. Daytime hours for the touring tracks are not stated.
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: wednesday
+    start_time: null
+    end_time: 21:00
+    valid_from: null
+    valid_until: null
+    summary: From January, the Savoleyres sector is open every Wednesday until 21:00 for night ski tours. The page does not publish the year, the day in January, or a season end. Another Valais page describes a Wednesday evening ascent to La Croix de Coeur with the last descent at 21:00.
+    source_url: https://www.valais.ch/de/erleben/aktivitaeten/ski-snowboard/tourenskifahren/skitouren-verbier
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Verbier&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "Verbier"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.0961011&lon=7.2286765&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.valais.ch/de/erleben/aktivitaeten/ski-snowboard/tourenskifahren/skitouren-verbier
+    title: Skitouren in Verbier | Wallis Schweiz
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - allowed
+      - hours
+      - tour_nights
+  - url: https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren
+    title: Nächtliches Tourenskifahren | Wallis Schweiz
+    accessed: 2026-11-28
+    supports:
+      - name
+      - tour_nights
+notes: The seven touring tracks are attributed to Verbier, Val de Bagnes, and La Tzoumaz together, not to Verbier village alone. No site=piste relation was linked. The night-listing page names the Croix de Coeur route and a last descent at 21:00; the tracks page is the source of the structured Wednesday end time because it states 'until 21:00'.
+last_verified: 2026-11-28

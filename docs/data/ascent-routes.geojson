@@ -8969,7 +8969,9 @@
         "osm_type": "way",
         "osm_id": 28832974,
         "name": null,
-        "resort_ids": [],
+        "resort_ids": [
+          "saas-fee"
+        ],
         "license": "ODbL"
       }
     },
@@ -9096,7 +9098,9 @@
         "osm_type": "way",
         "osm_id": 28832975,
         "name": null,
-        "resort_ids": [],
+        "resort_ids": [
+          "saas-fee"
+        ],
         "license": "ODbL"
       }
     },
@@ -31525,7 +31529,9 @@
         "osm_type": "way",
         "osm_id": 314564086,
         "name": null,
-        "resort_ids": [],
+        "resort_ids": [
+          "saas-fee"
+        ],
         "license": "ODbL"
       }
     },
@@ -47939,7 +47945,9 @@
         "osm_type": "way",
         "osm_id": 1052240986,
         "name": null,
-        "resort_ids": [],
+        "resort_ids": [
+          "leukerbad"
+        ],
         "license": "ODbL"
       }
     },

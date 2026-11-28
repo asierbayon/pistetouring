@@ -5,5 +5,446 @@
     "facts": "CC BY 4.0",
     "geometries": "Each point uses coordinate_license. ODbL means the point geometry is © OpenStreetMap contributors and is not CC BY 4.0."
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3989488,
+          46.2970711
+        ]
+      },
+      "properties": {
+        "id": "anzere",
+        "name": "Anzère",
+        "canton": "VS",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Anz%C3%A8re&format=jsonv2&countrycodes=ch&limit=3",
+        "website": "https://www.anzere.ch/de/aktivitaten/winteraktivitaeten/winterliche-erlebnisse/nacht-skitouren/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9748893,
+          46.3829391
+        ]
+      },
+      "properties": {
+        "id": "belalp",
+        "name": "Belalp",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/15310559",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.0627954,
+          46.3905924
+        ]
+      },
+      "properties": {
+        "id": "bettmeralp",
+        "name": "Bettmeralp",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Bettmeralp&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8687665,
+          46.1756791
+        ]
+      },
+      "properties": {
+        "id": "champery",
+        "name": "Champéry",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Champ%C3%A9ry&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1168165,
+          46.0305776
+        ]
+      },
+      "properties": {
+        "id": "champex-lac",
+        "name": "Champex-Lac",
+        "canton": "VS",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Champex-Lac&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4955026,
+          46.3345738
+        ]
+      },
+      "properties": {
+        "id": "crans-montana",
+        "name": "Crans-Montana",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/3162703",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.8575062,
+          46.1925237
+        ]
+      },
+      "properties": {
+        "id": "graechen",
+        "name": "Grächen",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9142702",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2348916,
+          46.1444445
+        ]
+      },
+      "properties": {
+        "id": "la-tzoumaz",
+        "name": "La Tzoumaz",
+        "canton": "VS",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=La+Tzoumaz&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.7703978,
+          46.416415
+        ]
+      },
+      "properties": {
+        "id": "lauchernalp",
+        "name": "Lauchernalp",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/15310723",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.601168,
+          46.3991271
+        ]
+      },
+      "properties": {
+        "id": "leukerbad",
+        "name": "Leukerbad - Gemmipass",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/14362070",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8581016,
+          46.2376589
+        ]
+      },
+      "properties": {
+        "id": "morgins",
+        "name": "Morgins",
+        "canton": "VS",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Morgins&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4722878,
+          46.2125453
+        ]
+      },
+      "properties": {
+        "id": "nax-mont-noble",
+        "name": "Nax - Mont Noble",
+        "canton": "VS",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9195449",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3051008,
+          46.1867083
+        ]
+      },
+      "properties": {
+        "id": "nendaz",
+        "name": "Nendaz",
+        "canton": "VS",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Nendaz&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1723377,
+          46.1989846
+        ]
+      },
+      "properties": {
+        "id": "ovronnaz",
+        "name": "Ovronnaz",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Ovronnaz&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9224257,
+          46.0735537
+        ]
+      },
+      "properties": {
+        "id": "saas-fee",
+        "name": "Saas Fee",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/3609152",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6254099,
+          46.2364115
+        ]
+      },
+      "properties": {
+        "id": "saint-luc",
+        "name": "Saint-Luc - Chandolin",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/5976698",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2286765,
+          46.0961011
+        ]
+      },
+      "properties": {
+        "id": "verbier",
+        "name": "Verbier",
+        "canton": "VS",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Verbier&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5311882,
+          46.2396731
+        ]
+      },
+      "properties": {
+        "id": "vercorin",
+        "name": "Vercorin",
+        "canton": "VS",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9195450",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3363267,
+          46.1955082
+        ]
+      },
+      "properties": {
+        "id": "veysonnaz",
+        "name": "Veysonnaz",
+        "canton": "VS",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Veysonnaz&format=jsonv2&countrycodes=ch&limit=1&addressdetails=1",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.749254,
+          46.0212076
+        ]
+      },
+      "properties": {
+        "id": "zermatt",
+        "name": "Zermatt",
+        "canton": "VS",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Zermatt&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    }
+  ]
 }

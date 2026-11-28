@@ -1,0 +1,47 @@
+id: morgins
+name: Morgins
+canton: VS
+website: null
+coordinates:
+  lat: 46.2376589
+  lon: 6.8581016
+  source_url: https://nominatim.openstreetmap.org/search?q=Morgins&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for Morgins on 2026-11-28 returned OpenStreetMap node 616748 (village). This is the village centroid, not a piste-site centre.
+  license: ODbL
+allowed: restricted
+allowed_summary: Valais tourism says ski tourers meet every Friday evening and climb the Foilleuse piste toward Restaurant Là Ö, which is open until 21:30. No piste clock times and no daytime rule are stated.
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: friday
+    start_time: null
+    end_time: null
+    valid_from: null
+    valid_until: null
+    summary: Every Friday evening via the Foilleuse piste toward Restaurant Là Ö. The page says the restaurant is open until 21:30 and does not state a piste start or end time, or a season window.
+    source_url: https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Morgins&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "Morgins"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.2376589&lon=6.8581016&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren
+    title: Nächtliches Tourenskifahren | Wallis Schweiz
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - allowed
+      - tour_nights
+notes: The village page retrieved from a Morgins URL on 2026-11-28 promotes a rando-parc for ski touring. It does not state piste hours, so it is not used as a rule source. No site=piste relation was linked.
+last_verified: 2026-11-28

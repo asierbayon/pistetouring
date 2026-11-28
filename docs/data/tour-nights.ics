@@ -22,4 +22,199 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:anzere-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Anzère: Every Wednesday from 23 December 2026 through 17 March 202
+ 7\, 16:00–22:00\, on Piste des Masques (820 m vertical). A headlamp is r
+ equired. The page says this depends on snow conditions.
+DESCRIPTION:Every Wednesday from 23 December 2026 through 17 March 2027\, 1
+ 6:00–22:00\, on Piste des Masques (820 m vertical). A headlamp is requir
+ ed. The page says this depends on snow conditions.\nSource: https://www.an
+ zere.ch/de/aktivitaten/winteraktivitaeten/winterliche-erlebnisse/nacht-ski
+ touren/
+URL:https://www.anzere.ch/de/aktivitaten/winteraktivitaeten/winterliche-erl
+ ebnisse/nacht-skitouren/
+LOCATION:Anzère
+CATEGORIES:TOUR-NIGHT
+GEO:46.2970711;7.3989488
+DTSTART;TZID=Europe/Zurich:20261223T160000
+DTEND;TZID=Europe/Zurich:20261223T220000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270317T210000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:champex-lac-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Champex-Lac: Every Thursday evening. The page names Restaurant La B
+ reya and does not publish clock times or a season window.
+DESCRIPTION:Every Thursday evening. The page names Restaurant La Breya and 
+ does not publish clock times or a season window.\nSource: https://www.vala
+ is.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren\
+ nThe source does not publish a season start. The first calendar date is th
+ e record verification date\, or the next matching weekday\, not an announc
+ ed opening day.\nThe source does not publish a season end\, so this weekly
+  rule has no UNTIL.
+URL:https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtlich
+ es-tourenskifahren
+LOCATION:Champex-Lac
+CATEGORIES:TOUR-NIGHT
+GEO:46.0305776;7.1168165
+DTSTART;VALUE=DATE:20261203
+RRULE:FREQ=WEEKLY;BYDAY=TH
+END:VEVENT
+BEGIN:VEVENT
+UID:la-tzoumaz-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:La Tzoumaz: Every Wednesday evening in the Savoleyres sector. The p
+ age says Restaurant Savoleyres is open until 21:00 and does not state a pi
+ ste start or end time\, or a season window.
+DESCRIPTION:Every Wednesday evening in the Savoleyres sector. The page says
+  Restaurant Savoleyres is open until 21:00 and does not state a piste star
+ t or end time\, or a season window.\nSource: https://www.valais.ch/de/erle
+ ben/inspirationen/ski-snowboard/naechtliches-tourenskifahren\nThe source d
+ oes not publish a season start. The first calendar date is the record veri
+ fication date\, or the next matching weekday\, not an announced opening da
+ y.\nThe source does not publish a season end\, so this weekly rule has no 
+ UNTIL.
+URL:https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtlich
+ es-tourenskifahren
+LOCATION:La Tzoumaz
+CATEGORIES:TOUR-NIGHT
+GEO:46.1444445;7.2348916
+DTSTART;VALUE=DATE:20261202
+RRULE:FREQ=WEEKLY;BYDAY=WE
+END:VEVENT
+BEGIN:VEVENT
+UID:morgins-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Morgins: Every Friday evening via the Foilleuse piste toward Restau
+ rant Là Ö. The page says the restaurant is open until 21:30 and does not
+  state a piste start or end time\, or a season window.
+DESCRIPTION:Every Friday evening via the Foilleuse piste toward Restaurant 
+ Là Ö. The page says the restaurant is open until 21:30 and does not stat
+ e a piste start or end time\, or a season window.\nSource: https://www.val
+ ais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren
+ \nThe source does not publish a season start. The first calendar date is t
+ he record verification date\, or the next matching weekday\, not an announ
+ ced opening day.\nThe source does not publish a season end\, so this weekl
+ y rule has no UNTIL.
+URL:https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtlich
+ es-tourenskifahren
+LOCATION:Morgins
+CATEGORIES:TOUR-NIGHT
+GEO:46.2376589;6.8581016
+DTSTART;VALUE=DATE:20261204
+RRULE:FREQ=WEEKLY;BYDAY=FR
+END:VEVENT
+BEGIN:VEVENT
+UID:nax-mont-noble-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Nax - Mont Noble: Every Thursday evening in Nax. The page says Rest
+ aurant La Dzorniva is open until 22:00 and does not state a piste start or
+  end time\, or a season window.
+DESCRIPTION:Every Thursday evening in Nax. The page says Restaurant La Dzor
+ niva is open until 22:00 and does not state a piste start or end time\, or
+  a season window.\nSource: https://www.valais.ch/de/erleben/inspirationen/
+ ski-snowboard/naechtliches-tourenskifahren\nThe source does not publish a 
+ season start. The first calendar date is the record verification date\, or
+  the next matching weekday\, not an announced opening day.\nThe source doe
+ s not publish a season end\, so this weekly rule has no UNTIL.
+URL:https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtlich
+ es-tourenskifahren
+LOCATION:Nax - Mont Noble
+CATEGORIES:TOUR-NIGHT
+GEO:46.2125453;7.4722878
+DTSTART;VALUE=DATE:20261203
+RRULE:FREQ=WEEKLY;BYDAY=TH
+END:VEVENT
+BEGIN:VEVENT
+UID:nendaz-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Nendaz: Every Wednesday evening on the Jean-Pierre piste or the Alp
+ age piste. The page says Restaurant Tracouet is open until 22:00 and does 
+ not state a piste start or end time\, or a season window.
+DESCRIPTION:Every Wednesday evening on the Jean-Pierre piste or the Alpage 
+ piste. The page says Restaurant Tracouet is open until 22:00 and does not 
+ state a piste start or end time\, or a season window.\nSource: https://www
+ .valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifa
+ hren\nThe source does not publish a season start. The first calendar date 
+ is the record verification date\, or the next matching weekday\, not an an
+ nounced opening day.\nThe source does not publish a season end\, so this w
+ eekly rule has no UNTIL.
+URL:https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtlich
+ es-tourenskifahren
+LOCATION:Nendaz
+CATEGORIES:TOUR-NIGHT
+GEO:46.1867083;7.3051008
+DTSTART;VALUE=DATE:20261202
+RRULE:FREQ=WEEKLY;BYDAY=WE
+END:VEVENT
+BEGIN:VEVENT
+UID:verbier-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Verbier: From January\, the Savoleyres sector is open every Wednesd
+ ay until 21:00 for night ski tours. The page does not publish the year\, t
+ he day in January\, or a season end. Another Valais page describes a Wedne
+ sday evening ascent to La Croix de Coeur with the last descent at 21:00.
+DESCRIPTION:From January\, the Savoleyres sector is open every Wednesday un
+ til 21:00 for night ski tours. The page does not publish the year\, the da
+ y in January\, or a season end. Another Valais page describes a Wednesday 
+ evening ascent to La Croix de Coeur with the last descent at 21:00.\nSourc
+ e: https://www.valais.ch/de/erleben/aktivitaeten/ski-snowboard/tourenskifa
+ hren/skitouren-verbier\nThe source does not publish a season start. The fi
+ rst calendar date is the record verification date\, or the next matching w
+ eekday\, not an announced opening day.\nThe source does not publish a seas
+ on end\, so this weekly rule has no UNTIL.\nThe source states an end time 
+ of 21:00 and no start time.
+URL:https://www.valais.ch/de/erleben/aktivitaeten/ski-snowboard/tourenskifa
+ hren/skitouren-verbier
+LOCATION:Verbier
+CATEGORIES:TOUR-NIGHT
+GEO:46.0961011;7.2286765
+DTSTART;VALUE=DATE:20261202
+RRULE:FREQ=WEEKLY;BYDAY=WE
+END:VEVENT
+BEGIN:VEVENT
+UID:vercorin-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Vercorin: Every Tuesday evening until 22:00. The page does not publ
+ ish a start time or a season start or end.
+DESCRIPTION:Every Tuesday evening until 22:00. The page does not publish a 
+ start time or a season start or end.\nSource: https://www.valais.ch/de/erl
+ eben/inspirationen/ski-snowboard/naechtliches-tourenskifahren\nThe source 
+ does not publish a season start. The first calendar date is the record ver
+ ification date\, or the next matching weekday\, not an announced opening d
+ ay.\nThe source does not publish a season end\, so this weekly rule has no
+  UNTIL.\nThe source states an end time of 22:00 and no start time.
+URL:https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtlich
+ es-tourenskifahren
+LOCATION:Vercorin
+CATEGORIES:TOUR-NIGHT
+GEO:46.2396731;7.5311882
+DTSTART;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=TU
+END:VEVENT
+BEGIN:VEVENT
+UID:veysonnaz-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Veysonnaz: Every Tuesday evening on the Mayens piste\, from the gon
+ dola top station toward Restaurant Mont-Rouge. The page says the restauran
+ t is open until 21:30 and does not state a piste start or end time\, or a 
+ season window.
+DESCRIPTION:Every Tuesday evening on the Mayens piste\, from the gondola to
+ p station toward Restaurant Mont-Rouge. The page says the restaurant is op
+ en until 21:30 and does not state a piste start or end time\, or a season 
+ window.\nSource: https://www.valais.ch/de/erleben/inspirationen/ski-snowbo
+ ard/naechtliches-tourenskifahren\nThe source does not publish a season sta
+ rt. The first calendar date is the record verification date\, or the next 
+ matching weekday\, not an announced opening day.\nThe source does not publ
+ ish a season end\, so this weekly rule has no UNTIL.
+URL:https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtlich
+ es-tourenskifahren
+LOCATION:Veysonnaz
+CATEGORIES:TOUR-NIGHT
+GEO:46.1955082;7.3363267
+DTSTART;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=TU
+END:VEVENT
 END:VCALENDAR

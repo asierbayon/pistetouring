@@ -1,0 +1,31 @@
+id: saas-fee
+name: Saas Fee
+canton: VS
+website: null
+coordinates:
+  lat: 46.0735537
+  lon: 7.9224257
+  source_url: https://www.openstreetmap.org/relation/3609152
+  source_note: OpenStreetMap relation 3609152 (site=piste, name "Saas Fee"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: 3609152
+sources:
+  - url: https://www.openstreetmap.org/relation/3609152
+    title: OpenStreetMap relation 3609152 (Saas Fee)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.0736&lon=7.9224&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort.
+last_verified: 2026-11-28

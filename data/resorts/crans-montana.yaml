@@ -1,0 +1,31 @@
+id: crans-montana
+name: Crans-Montana
+canton: VS
+website: null
+coordinates:
+  lat: 46.3345738
+  lon: 7.4955026
+  source_url: https://www.openstreetmap.org/relation/3162703
+  source_note: OpenStreetMap relation 3162703 (site=piste, name "Crans-Montana"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: 3162703
+sources:
+  - url: https://www.openstreetmap.org/relation/3162703
+    title: OpenStreetMap relation 3162703 (Crans-Montana)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.3346&lon=7.4955&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort.
+last_verified: 2026-11-28

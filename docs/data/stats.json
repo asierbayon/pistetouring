@@ -1,20 +1,20 @@
 {
-  "resorts": 0,
+  "resorts": 20,
   "allowed": {
     "yes": 0,
     "no": 0,
-    "restricted": 0,
-    "unknown": 0
+    "restricted": 9,
+    "unknown": 11
   },
   "fee": {
     "free": 0,
     "ticket": 0,
-    "unknown": 0
+    "unknown": 20
   },
-  "with_sourced_tour_night": 0,
-  "with_linked_ascent_route": 0,
+  "with_sourced_tour_night": 9,
+  "with_linked_ascent_route": 2,
   "ascent_route_features": 495,
-  "linked_ascent_route_features": 0,
+  "linked_ascent_route_features": 4,
   "overpass_retrieved": "2026-11-28",
   "osm_data_timestamp": "2026-11-28T09:45:06Z"
 }

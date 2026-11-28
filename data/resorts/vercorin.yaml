@@ -1,0 +1,48 @@
+id: vercorin
+name: Vercorin
+canton: VS
+website: null
+coordinates:
+  lat: 46.2396731
+  lon: 7.5311882
+  source_url: https://www.openstreetmap.org/relation/9195450
+  source_note: OpenStreetMap relation 9195450 (site=piste, name "Vercorin"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: restricted
+allowed_summary: Valais tourism says ski tourers are welcome in Vercorin every Tuesday evening until 22:00. The page does not state a start time, a season window, or a daytime rule.
+allowed_hours: Tuesday evenings until 22:00. No start time is published on the cited page.
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: tuesday
+    start_time: null
+    end_time: 22:00
+    valid_from: null
+    valid_until: null
+    summary: Every Tuesday evening until 22:00. The page does not publish a start time or a season start or end.
+    source_url: https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren
+osm_site_relation_id: 9195450
+sources:
+  - url: https://www.openstreetmap.org/relation/9195450
+    title: OpenStreetMap relation 9195450 (Vercorin)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.2397&lon=7.5312&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren
+    title: Nächtliches Tourenskifahren | Wallis Schweiz
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - allowed
+      - hours
+      - tour_nights
+notes: Daytime uphill rules and any fee are not stated on the Valais tourism page opened on 2026-11-28. Restaurant L'Etable is mentioned as a stop; that is not stored as a piste rule.
+last_verified: 2026-11-28

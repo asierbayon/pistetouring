@@ -1,0 +1,47 @@
+id: la-tzoumaz
+name: La Tzoumaz
+canton: VS
+website: null
+coordinates:
+  lat: 46.1444445
+  lon: 7.2348916
+  source_url: https://nominatim.openstreetmap.org/search?q=La+Tzoumaz&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for La Tzoumaz on 2026-11-28 returned OpenStreetMap node 316314676 (village). This is the village centroid, not a piste-site centre.
+  license: ODbL
+allowed: restricted
+allowed_summary: Valais tourism says the Savoleyres sector is available to ski tourers every Wednesday evening. Restaurant Savoleyres is open until 21:00. No piste clock times and no daytime rule are stated.
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: wednesday
+    start_time: null
+    end_time: null
+    valid_from: null
+    valid_until: null
+    summary: Every Wednesday evening in the Savoleyres sector. The page says Restaurant Savoleyres is open until 21:00 and does not state a piste start or end time, or a season window.
+    source_url: https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=La+Tzoumaz&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "La Tzoumaz"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.1444445&lon=7.2348916&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren
+    title: Nächtliches Tourenskifahren | Wallis Schweiz
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - allowed
+      - tour_nights
+notes: A separate Valais page about Verbier says seven secured touring tracks are available in Verbier, Val de Bagnes, and La Tzoumaz together. That count is recorded on the Verbier entry and is not repeated here as a La Tzoumaz-only figure. No site=piste relation was linked, so ascent lines are not attached.
+last_verified: 2026-11-28

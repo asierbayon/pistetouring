@@ -1,0 +1,48 @@
+id: anzere
+name: Anzère
+canton: VS
+website: https://www.anzere.ch/de/aktivitaten/winteraktivitaeten/winterliche-erlebnisse/nacht-skitouren/
+coordinates:
+  lat: 46.2970711
+  lon: 7.3989488
+  source_url: https://nominatim.openstreetmap.org/search?q=Anz%C3%A8re&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for Anzère on 2026-11-28 returned OpenStreetMap node 619319871 (village). This is the village centroid, not a piste-site centre.
+  license: ODbL
+allowed: restricted
+allowed_summary: Anzère tourism says Piste des Masques is open for ski tours and ski descents on Wednesdays from 16:00 to 22:00, every Wednesday from 23 December 2026 through 17 March 2027. The page does not state a general daytime rule.
+allowed_hours: Wednesdays 16:00–22:00 from 23 December 2026 through 17 March 2027, on Piste des Masques.
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: wednesday
+    start_time: 16:00
+    end_time: 22:00
+    valid_from: 2026-12-23
+    valid_until: 2027-03-17
+    summary: Every Wednesday from 23 December 2026 through 17 March 2027, 16:00–22:00, on Piste des Masques (820 m vertical). A headlamp is required. The page says this depends on snow conditions.
+    source_url: https://www.anzere.ch/de/aktivitaten/winteraktivitaeten/winterliche-erlebnisse/nacht-skitouren/
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Anz%C3%A8re&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "Anzère"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.2970711&lon=7.3989488&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.anzere.ch/de/aktivitaten/winteraktivitaeten/winterliche-erlebnisse/nacht-skitouren/
+    title: Nacht-Skitouren - Anzère Tourismus
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - allowed
+      - hours
+      - tour_nights
+notes: The Valais tourism roundup also lists Anzère on Wednesday evenings and says the last descent is at 21:30, with the offer starting at the end of December. The resort page opened the same day gives the dates and 16:00–22:00, so the structured fields follow the resort page. No fee is stated. The coordinate is the village centroid; no site=piste relation was linked.
+last_verified: 2026-11-28

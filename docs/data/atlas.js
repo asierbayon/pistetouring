@@ -4,26 +4,1050 @@
 */
 window.PISTETOURING_ATLAS = {
   "stats": {
-    "resorts": 0,
+    "resorts": 20,
     "allowed": {
       "yes": 0,
       "no": 0,
-      "restricted": 0,
-      "unknown": 0
+      "restricted": 9,
+      "unknown": 11
     },
     "fee": {
       "free": 0,
       "ticket": 0,
-      "unknown": 0
+      "unknown": 20
     },
-    "with_sourced_tour_night": 0,
-    "with_linked_ascent_route": 0,
+    "with_sourced_tour_night": 9,
+    "with_linked_ascent_route": 2,
     "ascent_route_features": 495,
-    "linked_ascent_route_features": 0,
+    "linked_ascent_route_features": 4,
     "overpass_retrieved": "2026-11-28",
     "osm_data_timestamp": "2026-11-28T09:45:06Z"
   },
-  "resorts": [],
+  "resorts": [
+    {
+      "id": "anzere",
+      "name": "Anzère",
+      "canton": "VS",
+      "website": "https://www.anzere.ch/de/aktivitaten/winteraktivitaeten/winterliche-erlebnisse/nacht-skitouren/",
+      "coordinates": {
+        "lat": 46.2970711,
+        "lon": 7.3989488,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Anz%C3%A8re&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Anzère on 2026-11-28 returned OpenStreetMap node 619319871 (village). This is the village centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "Anzère tourism says Piste des Masques is open for ski tours and ski descents on Wednesdays from 16:00 to 22:00, every Wednesday from 23 December 2026 through 17 March 2027. The page does not state a general daytime rule.",
+      "allowed_hours": "Wednesdays 16:00–22:00 from 23 December 2026 through 17 March 2027, on Piste des Masques.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "wednesday",
+          "start_time": "16:00",
+          "end_time": "22:00",
+          "valid_from": "2026-12-23",
+          "valid_until": "2027-03-17",
+          "summary": "Every Wednesday from 23 December 2026 through 17 March 2027, 16:00–22:00, on Piste des Masques (820 m vertical). A headlamp is required. The page says this depends on snow conditions.",
+          "source_url": "https://www.anzere.ch/de/aktivitaten/winteraktivitaeten/winterliche-erlebnisse/nacht-skitouren/"
+        }
+      ],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Anz%C3%A8re&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Anzère\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.2970711&lon=7.3989488&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.anzere.ch/de/aktivitaten/winteraktivitaeten/winterliche-erlebnisse/nacht-skitouren/",
+          "title": "Nacht-Skitouren - Anzère Tourismus",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "The Valais tourism roundup also lists Anzère on Wednesday evenings and says the last descent is at 21:30, with the offer starting at the end of December. The resort page opened the same day gives the dates and 16:00–22:00, so the structured fields follow the resort page. No fee is stated. The coordinate is the village centroid; no site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "belalp",
+      "name": "Belalp",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.3829391,
+        "lon": 7.9748893,
+        "source_url": "https://www.openstreetmap.org/relation/15310559",
+        "source_note": "OpenStreetMap relation 15310559 (site=piste, name \"Belalp\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 15310559,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/15310559",
+          "title": "OpenStreetMap relation 15310559 (Belalp)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.3829&lon=7.9749&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "bettmeralp",
+      "name": "Bettmeralp",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.3905924,
+        "lon": 8.0627954,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Bettmeralp&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Bettmeralp on 2026-11-28 returned OpenStreetMap relation 3411183 (administrative). This is the municipality centroid, not a piste-site centre. No Aletsch Arena site=piste relation was in the 2026-11-28 extract.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Bettmeralp&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Bettmeralp\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.3905924&lon=8.0627954&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort. The coordinate is the OpenStreetMap place returned by the cited Nominatim search (village, municipality, or station), not a piste-site centre. No site=piste relation from the 2026-11-28 Overpass extract was tied to this record, so no ascent line is linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "champery",
+      "name": "Champéry",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.1756791,
+        "lon": 6.8687665,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Champ%C3%A9ry&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Champéry on 2026-11-28 returned OpenStreetMap relation 1685287 (administrative). This is the municipality centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Champ%C3%A9ry&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Champéry\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.1756791&lon=6.8687665&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort. The coordinate is the OpenStreetMap place returned by the cited Nominatim search (village, municipality, or station), not a piste-site centre. No site=piste relation from the 2026-11-28 Overpass extract was tied to this record, so no ascent line is linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "champex-lac",
+      "name": "Champex-Lac",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.0305776,
+        "lon": 7.1168165,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Champex-Lac&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Champex-Lac on 2026-11-28 returned OpenStreetMap node 240105235 (village). This is the village centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "Valais tourism says a night ski tour is offered in Champex-Lac every Thursday evening. No clock times, season window, or daytime rule are stated.",
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "thursday",
+          "start_time": null,
+          "end_time": null,
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "Every Thursday evening. The page names Restaurant La Breya and does not publish clock times or a season window.",
+          "source_url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren"
+        }
+      ],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Champex-Lac&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Champex-Lac\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.0305776&lon=7.1168165&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren",
+          "title": "Nächtliches Tourenskifahren | Wallis Schweiz",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "No site=piste relation was linked, so ascent lines are not attached. The page does not state a fee.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "crans-montana",
+      "name": "Crans-Montana",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.3345738,
+        "lon": 7.4955026,
+        "source_url": "https://www.openstreetmap.org/relation/3162703",
+        "source_note": "OpenStreetMap relation 3162703 (site=piste, name \"Crans-Montana\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 3162703,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/3162703",
+          "title": "OpenStreetMap relation 3162703 (Crans-Montana)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.3346&lon=7.4955&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "graechen",
+      "name": "Grächen",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.1925237,
+        "lon": 7.8575062,
+        "source_url": "https://www.openstreetmap.org/relation/9142702",
+        "source_note": "OpenStreetMap relation 9142702 (site=piste, name \"Grächen\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9142702,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9142702",
+          "title": "OpenStreetMap relation 9142702 (Grächen)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.1925&lon=7.8575&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "la-tzoumaz",
+      "name": "La Tzoumaz",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.1444445,
+        "lon": 7.2348916,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=La+Tzoumaz&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for La Tzoumaz on 2026-11-28 returned OpenStreetMap node 316314676 (village). This is the village centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "Valais tourism says the Savoleyres sector is available to ski tourers every Wednesday evening. Restaurant Savoleyres is open until 21:00. No piste clock times and no daytime rule are stated.",
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "wednesday",
+          "start_time": null,
+          "end_time": null,
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "Every Wednesday evening in the Savoleyres sector. The page says Restaurant Savoleyres is open until 21:00 and does not state a piste start or end time, or a season window.",
+          "source_url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren"
+        }
+      ],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=La+Tzoumaz&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"La Tzoumaz\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.1444445&lon=7.2348916&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren",
+          "title": "Nächtliches Tourenskifahren | Wallis Schweiz",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "A separate Valais page about Verbier says seven secured touring tracks are available in Verbier, Val de Bagnes, and La Tzoumaz together. That count is recorded on the Verbier entry and is not repeated here as a La Tzoumaz-only figure. No site=piste relation was linked, so ascent lines are not attached.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "lauchernalp",
+      "name": "Lauchernalp",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.416415,
+        "lon": 7.7703978,
+        "source_url": "https://www.openstreetmap.org/relation/15310723",
+        "source_note": "OpenStreetMap relation 15310723 (site=piste, name \"Lauchernalp\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 15310723,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/15310723",
+          "title": "OpenStreetMap relation 15310723 (Lauchernalp)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.4164&lon=7.7704&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Lauchernalp, in the Lötschental.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "leukerbad",
+      "name": "Leukerbad - Gemmipass",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.3991271,
+        "lon": 7.601168,
+        "source_url": "https://www.openstreetmap.org/relation/14362070",
+        "source_note": "OpenStreetMap relation 14362070 (site=piste, name \"Leukerbad - Gemmipass\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 14362070,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/14362070",
+          "title": "OpenStreetMap relation 14362070 (Leukerbad - Gemmipass)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.3991&lon=7.6012&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is \"Leukerbad - Gemmipass\".",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "morgins",
+      "name": "Morgins",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.2376589,
+        "lon": 6.8581016,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Morgins&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Morgins on 2026-11-28 returned OpenStreetMap node 616748 (village). This is the village centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "Valais tourism says ski tourers meet every Friday evening and climb the Foilleuse piste toward Restaurant Là Ö, which is open until 21:30. No piste clock times and no daytime rule are stated.",
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "friday",
+          "start_time": null,
+          "end_time": null,
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "Every Friday evening via the Foilleuse piste toward Restaurant Là Ö. The page says the restaurant is open until 21:30 and does not state a piste start or end time, or a season window.",
+          "source_url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren"
+        }
+      ],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Morgins&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Morgins\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.2376589&lon=6.8581016&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren",
+          "title": "Nächtliches Tourenskifahren | Wallis Schweiz",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "The village page retrieved from a Morgins URL on 2026-11-28 promotes a rando-parc for ski touring. It does not state piste hours, so it is not used as a rule source. No site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "nax-mont-noble",
+      "name": "Nax - Mont Noble",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.2125453,
+        "lon": 7.4722878,
+        "source_url": "https://www.openstreetmap.org/relation/9195449",
+        "source_note": "OpenStreetMap relation 9195449 (site=piste, name \"Nax - Mont Noble\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "Valais tourism says night ski tourers meet in Nax every Thursday evening. Restaurant La Dzorniva serves until 22:00. No piste clock times and no daytime rule are stated.",
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "thursday",
+          "start_time": null,
+          "end_time": null,
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "Every Thursday evening in Nax. The page says Restaurant La Dzorniva is open until 22:00 and does not state a piste start or end time, or a season window.",
+          "source_url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren"
+        }
+      ],
+      "osm_site_relation_id": 9195449,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9195449",
+          "title": "OpenStreetMap relation 9195449 (Nax - Mont Noble)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.2125&lon=7.4723&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren",
+          "title": "Nächtliches Tourenskifahren | Wallis Schweiz",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "The OpenStreetMap site name is 'Nax - Mont Noble'. The 22:00 time is a restaurant time, not a published piste closing time. A fee is not stated.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "nendaz",
+      "name": "Nendaz",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.1867083,
+        "lon": 7.3051008,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Nendaz&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Nendaz on 2026-11-28 returned OpenStreetMap relation 1685346 (administrative). This is the municipality centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "Valais tourism says the Jean-Pierre piste or the Alpage piste is available every Wednesday evening. Restaurant Tracouet is open until 22:00. No piste clock times and no daytime rule are stated.",
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "wednesday",
+          "start_time": null,
+          "end_time": null,
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "Every Wednesday evening on the Jean-Pierre piste or the Alpage piste. The page says Restaurant Tracouet is open until 22:00 and does not state a piste start or end time, or a season window.",
+          "source_url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren"
+        }
+      ],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Nendaz&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Nendaz\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.1867083&lon=7.3051008&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren",
+          "title": "Nächtliches Tourenskifahren | Wallis Schweiz",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "The coordinate is the Nendaz municipality centroid. No site=piste relation from the Overpass extract was linked, so ascent lines are not attached. The 22:00 time is a restaurant time, not a published piste closing time.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "ovronnaz",
+      "name": "Ovronnaz",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.1989846,
+        "lon": 7.1723377,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Ovronnaz&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Ovronnaz on 2026-11-28 returned OpenStreetMap node 325810324 (village). This is the village centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Ovronnaz&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Ovronnaz\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.1989846&lon=7.1723377&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort. The coordinate is the OpenStreetMap place returned by the cited Nominatim search (village, municipality, or station), not a piste-site centre. No site=piste relation from the 2026-11-28 Overpass extract was tied to this record, so no ascent line is linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "saas-fee",
+      "name": "Saas Fee",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.0735537,
+        "lon": 7.9224257,
+        "source_url": "https://www.openstreetmap.org/relation/3609152",
+        "source_note": "OpenStreetMap relation 3609152 (site=piste, name \"Saas Fee\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 3609152,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/3609152",
+          "title": "OpenStreetMap relation 3609152 (Saas Fee)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.0736&lon=7.9224&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "saint-luc",
+      "name": "Saint-Luc - Chandolin",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.2364115,
+        "lon": 7.6254099,
+        "source_url": "https://www.openstreetmap.org/relation/5976698",
+        "source_note": "OpenStreetMap relation 5976698 (site=piste, name \"Saint-Luc - Chandolin\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 5976698,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/5976698",
+          "title": "OpenStreetMap relation 5976698 (Saint-Luc - Chandolin)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.2364&lon=7.6254&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "verbier",
+      "name": "Verbier",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.0961011,
+        "lon": 7.2286765,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Verbier&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Verbier on 2026-11-28 returned OpenStreetMap node 310532759 (village). This is the village centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "Valais tourism says seven secured pistes (touring tracks) are available in Verbier, Val de Bagnes, and La Tzoumaz, and that the Savoleyres sector and Restaurant Savoleyres are open from January every Wednesday until 21:00 for night ski tours. The same page also shows an unexplained information field 'Pisten: 8'.",
+      "allowed_hours": "From January, Wednesdays until 21:00 in the Savoleyres sector. The page does not name the year or the January start date. Daytime hours for the touring tracks are not stated.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "wednesday",
+          "start_time": null,
+          "end_time": "21:00",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "From January, the Savoleyres sector is open every Wednesday until 21:00 for night ski tours. The page does not publish the year, the day in January, or a season end. Another Valais page describes a Wednesday evening ascent to La Croix de Coeur with the last descent at 21:00.",
+          "source_url": "https://www.valais.ch/de/erleben/aktivitaeten/ski-snowboard/tourenskifahren/skitouren-verbier"
+        }
+      ],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Verbier&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Verbier\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.0961011&lon=7.2286765&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.valais.ch/de/erleben/aktivitaeten/ski-snowboard/tourenskifahren/skitouren-verbier",
+          "title": "Skitouren in Verbier | Wallis Schweiz",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        },
+        {
+          "url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren",
+          "title": "Nächtliches Tourenskifahren | Wallis Schweiz",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "The seven touring tracks are attributed to Verbier, Val de Bagnes, and La Tzoumaz together, not to Verbier village alone. No site=piste relation was linked. The night-listing page names the Croix de Coeur route and a last descent at 21:00; the tracks page is the source of the structured Wednesday end time because it states 'until 21:00'.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "vercorin",
+      "name": "Vercorin",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.2396731,
+        "lon": 7.5311882,
+        "source_url": "https://www.openstreetmap.org/relation/9195450",
+        "source_note": "OpenStreetMap relation 9195450 (site=piste, name \"Vercorin\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "Valais tourism says ski tourers are welcome in Vercorin every Tuesday evening until 22:00. The page does not state a start time, a season window, or a daytime rule.",
+      "allowed_hours": "Tuesday evenings until 22:00. No start time is published on the cited page.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "tuesday",
+          "start_time": null,
+          "end_time": "22:00",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "Every Tuesday evening until 22:00. The page does not publish a start time or a season start or end.",
+          "source_url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren"
+        }
+      ],
+      "osm_site_relation_id": 9195450,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9195450",
+          "title": "OpenStreetMap relation 9195450 (Vercorin)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.2397&lon=7.5312&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren",
+          "title": "Nächtliches Tourenskifahren | Wallis Schweiz",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "Daytime uphill rules and any fee are not stated on the Valais tourism page opened on 2026-11-28. Restaurant L'Etable is mentioned as a stop; that is not stored as a piste rule.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "veysonnaz",
+      "name": "Veysonnaz",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.1955082,
+        "lon": 7.3363267,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Veysonnaz&format=jsonv2&countrycodes=ch&limit=1&addressdetails=1",
+        "source_note": "Nominatim search for Veysonnaz on 2026-11-28 returned OpenStreetMap relation 1685396 (administrative). This is the municipality centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "Valais tourism says the Mayens piste is available to ski tourers every Tuesday evening, with the ascent from the gondola top station toward Mont-Rouge. No clock times for the piste, and no daytime rule, are stated.",
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "tuesday",
+          "start_time": null,
+          "end_time": null,
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "Every Tuesday evening on the Mayens piste, from the gondola top station toward Restaurant Mont-Rouge. The page says the restaurant is open until 21:30 and does not state a piste start or end time, or a season window.",
+          "source_url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren"
+        }
+      ],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Veysonnaz&format=jsonv2&countrycodes=ch&limit=1&addressdetails=1",
+          "title": "Nominatim search for Veysonnaz",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren",
+          "title": "Nächtliches Tourenskifahren | Wallis Schweiz",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "The coordinate is the Veysonnaz municipality centroid from Nominatim, because the 2026-11-28 site=piste extract had no separate Veysonnaz relation to link. Ascent lines are therefore not attached. The 21:30 time on the source page is the restaurant closing time, not a piste closing time.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "zermatt",
+      "name": "Zermatt",
+      "canton": "VS",
+      "website": null,
+      "coordinates": {
+        "lat": 46.0212076,
+        "lon": 7.749254,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Zermatt&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Zermatt on 2026-11-28 returned OpenStreetMap relation 1685406 (administrative). This is the municipality centroid, not a piste-site centre. The Overpass site=piste extract did not include a Zermatt ski-area relation.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Zermatt&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Zermatt\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.0212076&lon=7.749254&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort. The coordinate is the OpenStreetMap place returned by the cited Nominatim search (village, municipality, or station), not a piste-site centre. No site=piste relation from the 2026-11-28 Overpass extract was tied to this record, so no ascent line is linked.",
+      "last_verified": "2026-11-28"
+    }
+  ],
   "routes": {
     "type": "FeatureCollection",
     "name": "OSM piste:type=skitour in Switzerland",
@@ -8995,7 +10019,9 @@ window.PISTETOURING_ATLAS = {
           "osm_type": "way",
           "osm_id": 28832974,
           "name": null,
-          "resort_ids": [],
+          "resort_ids": [
+            "saas-fee"
+          ],
           "license": "ODbL"
         }
       },
@@ -9122,7 +10148,9 @@ window.PISTETOURING_ATLAS = {
           "osm_type": "way",
           "osm_id": 28832975,
           "name": null,
-          "resort_ids": [],
+          "resort_ids": [
+            "saas-fee"
+          ],
           "license": "ODbL"
         }
       },
@@ -31551,7 +32579,9 @@ window.PISTETOURING_ATLAS = {
           "osm_type": "way",
           "osm_id": 314564086,
           "name": null,
-          "resort_ids": [],
+          "resort_ids": [
+            "saas-fee"
+          ],
           "license": "ODbL"
         }
       },
@@ -47965,7 +48995,9 @@ window.PISTETOURING_ATLAS = {
           "osm_type": "way",
           "osm_id": 1052240986,
           "name": null,
-          "resort_ids": [],
+          "resort_ids": [
+            "leukerbad"
+          ],
           "license": "ODbL"
         }
       },

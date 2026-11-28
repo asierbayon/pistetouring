@@ -1,0 +1,47 @@
+id: champex-lac
+name: Champex-Lac
+canton: VS
+website: null
+coordinates:
+  lat: 46.0305776
+  lon: 7.1168165
+  source_url: https://nominatim.openstreetmap.org/search?q=Champex-Lac&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for Champex-Lac on 2026-11-28 returned OpenStreetMap node 240105235 (village). This is the village centroid, not a piste-site centre.
+  license: ODbL
+allowed: restricted
+allowed_summary: Valais tourism says a night ski tour is offered in Champex-Lac every Thursday evening. No clock times, season window, or daytime rule are stated.
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: thursday
+    start_time: null
+    end_time: null
+    valid_from: null
+    valid_until: null
+    summary: Every Thursday evening. The page names Restaurant La Breya and does not publish clock times or a season window.
+    source_url: https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Champex-Lac&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "Champex-Lac"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.0305776&lon=7.1168165&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.valais.ch/de/erleben/inspirationen/ski-snowboard/naechtliches-tourenskifahren
+    title: Nächtliches Tourenskifahren | Wallis Schweiz
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - allowed
+      - tour_nights
+notes: No site=piste relation was linked, so ascent lines are not attached. The page does not state a fee.
+last_verified: 2026-11-28
