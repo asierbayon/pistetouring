@@ -1,0 +1,31 @@
+id: ebenalp
+name: Ebenalp-Horn
+canton: AI
+website: null
+coordinates:
+  lat: 47.2893233
+  lon: 9.4157205
+  source_url: https://www.openstreetmap.org/relation/19451117
+  source_note: OpenStreetMap relation 19451117 (site=piste, name "Ebenalp-Horn"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: 19451117
+sources:
+  - url: https://www.openstreetmap.org/relation/19451117
+    title: OpenStreetMap relation 19451117 (Ebenalp-Horn)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=47.2893&lon=9.4157&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.
+last_verified: 2026-11-28

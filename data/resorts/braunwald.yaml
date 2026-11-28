@@ -1,0 +1,38 @@
+id: braunwald
+name: Braunwald
+canton: GL
+website: https://braunwald.ch/de/winter/skitouren.html
+coordinates:
+  lat: 46.9528483
+  lon: 8.9934729
+  source_url: https://www.openstreetmap.org/relation/9051525
+  source_note: OpenStreetMap relation 9051525 (site=piste, name "Braunwald"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: restricted
+allowed_summary: On selected dates, which the page does not list, pistes 1 and 9 are open to ski tourers from 19:00 to 21:30. The page says those pistes should be used only on the official dates after piste closing, because winch cables are in use at night. A daytime rule and the actual dates are not stated.
+allowed_hours: "Selected dates, not listed on the page: pistes 1 and 9 from 19:00 to 21:30."
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: 9051525
+sources:
+  - url: https://www.openstreetmap.org/relation/9051525
+    title: OpenStreetMap relation 9051525 (Braunwald)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.9528&lon=8.9935&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://braunwald.ch/de/winter/skitouren.html
+    title: Skitouren - Braunwald
+    accessed: 2026-11-28
+    supports:
+      - name
+      - allowed
+      - hours
+notes: No weekday or calendar date is published, so there is no tour-night entry and nothing is written to the calendar. The guest information address on the page is Dorfstrasse 5, CH-8784 Braunwald. A fee is not stated.
+last_verified: 2026-11-28

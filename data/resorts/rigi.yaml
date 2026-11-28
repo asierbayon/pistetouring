@@ -1,0 +1,31 @@
+id: rigi
+name: Rigi
+canton: LU
+website: null
+coordinates:
+  lat: 47.044641
+  lon: 8.4687338
+  source_url: https://www.openstreetmap.org/relation/14360199
+  source_note: OpenStreetMap relation 14360199 (site=piste, name "Rigi"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: 14360199
+sources:
+  - url: https://www.openstreetmap.org/relation/14360199
+    title: OpenStreetMap relation 14360199 (Rigi)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=47.0446&lon=8.4687&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. Nominatim places this site centre in Lucerne. The record does not claim the whole Rigi area lies in one canton.
+last_verified: 2026-11-28

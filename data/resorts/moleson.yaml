@@ -1,0 +1,48 @@
+id: moleson
+name: Moléson
+canton: FR
+website: null
+coordinates:
+  lat: 46.5545728
+  lon: 7.0215725
+  source_url: https://www.openstreetmap.org/relation/9358658
+  source_note: OpenStreetMap relation 9358658 (site=piste, name "Moléson"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: restricted
+allowed_summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. The whole Moléson ski area is listed on Friday from 17:00 to 22:30. Other evenings are not allowed. Daytime use is something the page says tourers should avoid.
+allowed_hours: Friday 17:00–22:30 for the whole ski area, in the programme labelled winter 2025/2026.
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: friday
+    start_time: 17:00
+    end_time: 22:30
+    valid_from: null
+    valid_until: null
+    summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Friday 17:00–22:30 for the whole ski area. Other evenings are stated as not allowed.
+    source_url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+osm_site_relation_id: 9358658
+sources:
+  - url: https://www.openstreetmap.org/relation/9358658
+    title: OpenStreetMap relation 9358658 (Moléson)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.5546&lon=7.0216&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+    title: Abendliches Skitourenfahren in den Voralpen | La Gruyère
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - allowed
+      - hours
+      - tour_nights
+notes: A German Wikipedia list of closed Swiss ski areas also names Moléson-sur-Gruyères. That conflict is not resolved here. The hours above are only what La Gruyère Tourisme still publishes, labelled winter 2025/2026. A fee is not stated.
+last_verified: 2026-11-28

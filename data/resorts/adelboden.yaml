@@ -1,0 +1,31 @@
+id: adelboden
+name: Adelboden
+canton: BE
+website: null
+coordinates:
+  lat: 46.4927213
+  lon: 7.5587618
+  source_url: https://nominatim.openstreetmap.org/search?q=Adelboden&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for Adelboden on 2026-11-28 returned OpenStreetMap relation 1682357 (administrative). This is the municipality centroid, not a piste-site centre.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Adelboden&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "Adelboden"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.4927213&lon=7.5587618&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. An alpine-school page lists guided backcountry tours and is not used as a piste rule. No site=piste relation was linked.
+last_verified: 2026-11-28

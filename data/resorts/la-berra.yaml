@@ -1,0 +1,80 @@
+id: la-berra
+name: La Berra
+canton: FR
+website: null
+coordinates:
+  lat: 46.6783516
+  lon: 7.1675811
+  source_url: https://www.openstreetmap.org/relation/9363437
+  source_note: OpenStreetMap relation 9363437 (site=piste, name "La Berra"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: restricted
+allowed_summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. La Berra, Le Brand–La Gormanda, is listed Monday to Friday from 17:00 to 22:30. Other evenings are not allowed. The page says tourers should stay off pistes during the day and does not publish a daytime ban with hours.
+allowed_hours: Monday to Friday 17:00–22:30 on Le Brand–La Gormanda, in the programme labelled winter 2025/2026. No calendar dates are published.
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: monday
+    start_time: 17:00
+    end_time: 22:30
+    valid_from: null
+    valid_until: null
+    summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. On this weekday, Le Brand–La Gormanda is listed from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime presence on pistes is described as something tourers should avoid, not as a separate ban with hours.
+    source_url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+  - date: null
+    weekday: tuesday
+    start_time: 17:00
+    end_time: 22:30
+    valid_from: null
+    valid_until: null
+    summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. On this weekday, Le Brand–La Gormanda is listed from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime presence on pistes is described as something tourers should avoid, not as a separate ban with hours.
+    source_url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+  - date: null
+    weekday: wednesday
+    start_time: 17:00
+    end_time: 22:30
+    valid_from: null
+    valid_until: null
+    summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. On this weekday, Le Brand–La Gormanda is listed from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime presence on pistes is described as something tourers should avoid, not as a separate ban with hours.
+    source_url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+  - date: null
+    weekday: thursday
+    start_time: 17:00
+    end_time: 22:30
+    valid_from: null
+    valid_until: null
+    summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. On this weekday, Le Brand–La Gormanda is listed from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime presence on pistes is described as something tourers should avoid, not as a separate ban with hours.
+    source_url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+  - date: null
+    weekday: friday
+    start_time: 17:00
+    end_time: 22:30
+    valid_from: null
+    valid_until: null
+    summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. On this weekday, Le Brand–La Gormanda is listed from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime presence on pistes is described as something tourers should avoid, not as a separate ban with hours.
+    source_url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+osm_site_relation_id: 9363437
+sources:
+  - url: https://www.openstreetmap.org/relation/9363437
+    title: OpenStreetMap relation 9363437 (La Berra)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.6784&lon=7.1676&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+    title: Abendliches Skitourenfahren in den Voralpen | La Gruyère
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - allowed
+      - hours
+      - tour_nights
+notes: The resort's own page was not the source of these hours. La Gruyère Tourisme is the cantonal destination organisation. Thursday is listed twice on the page with the same times and is stored once. A fee is not stated.
+last_verified: 2026-11-28

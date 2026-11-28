@@ -1,0 +1,47 @@
+id: flumserberg
+name: Flumserberg
+canton: SG
+website: https://www.flumserberg.ch/skitouren
+coordinates:
+  lat: 47.0860593
+  lon: 9.2686924
+  source_url: https://www.openstreetmap.org/relation/9053173
+  source_note: OpenStreetMap relation 9053173 (site=piste, name "Flumserberg"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: restricted
+allowed_summary: Uphill travel is allowed only on Spiga pistes 1 and 1a between Tannenheim, Spiga/Prodalp, and Prodkamm. All other pistes are closed to ski tourers day and night. Ascent is single file at the piste edge.
+allowed_hours: Pistes 1 and 1a are closed from 17:00 to 08:00 Friday through Wednesday, and from 21:00 on Thursday. On Thursday they stay open until 21:00, including for night tours from Tannenheim via Spiga to Prodkamm.
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: thursday
+    start_time: null
+    end_time: 21:00
+    valid_from: null
+    valid_until: null
+    summary: Spiga pistes 1 and 1a, Tannenheim via Spiga to Prodkamm, are open on Thursday until 21:00. The page does not state a clock time when the Thursday night opening starts, or a season start or end. Other pistes are closed from 17:00.
+    source_url: https://www.flumserberg.ch/skitouren
+osm_site_relation_id: 9053173
+sources:
+  - url: https://www.openstreetmap.org/relation/9053173
+    title: OpenStreetMap relation 9053173 (Flumserberg)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=47.0861&lon=9.2687&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.flumserberg.ch/skitouren
+    title: Ski- und Snowboardtouren am Flumserberg
+    accessed: 2026-11-28
+    supports:
+      - name
+      - allowed
+      - hours
+      - tour_nights
+notes: The page does not state a fee. It says the daytime offer runs from the opening of pistes 1 and 1a until their last operating day of the winter, without giving those dates. A headlamp is required at night. The resort says ascent and descent are at one's own risk.
+last_verified: 2026-11-28

@@ -1,0 +1,36 @@
+id: andermatt
+name: Andermatt
+canton: UR
+website: null
+coordinates:
+  lat: 46.6340499
+  lon: 8.5948148
+  source_url: https://nominatim.openstreetmap.org/search?q=Andermatt&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for Andermatt on 2026-11-28 returned OpenStreetMap relation 1683057 (administrative). This is the municipality centroid, not a piste-site centre.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Andermatt&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "Andermatt"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.6340499&lon=8.5948148&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.andermatt-sedrun-disentis.ch/andermatt/de/pages/skitouren
+    title: Skitouren | Andermatt-Urserntal Tourismus
+    accessed: 2026-11-28
+    supports:
+      - name
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The tourism page opened the same day describes off-piste ski tours, avalanche equipment, and the Urner Haute Route. It does not state an uphill-on-piste rule. No site=piste relation was linked.
+last_verified: 2026-11-28

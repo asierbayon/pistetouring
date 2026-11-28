@@ -1,0 +1,48 @@
+id: arosa-lenzerheide
+name: Arosa Lenzerheide
+canton: GR
+website: https://arosalenzerheide.swiss/de/Skigebiet/Bergerlebnisse/Winterbergerlebnisse/Skitouren-Abend-am-Scalottas_ed_24963274
+coordinates:
+  lat: 46.7522834
+  lon: 9.5927036
+  source_url: https://www.openstreetmap.org/relation/7119568
+  source_note: OpenStreetMap relation 7119568 (site=piste, name "Arosa Lenzerheide"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: restricted
+allowed_summary: A marked tour from Fadail to Piz Scalottas is opened on Tuesday evenings. The page says all pistes are otherwise closed after operations for grooming, and that this route is the exception. It does not state a general daytime rule for the whole area.
+allowed_hours: Tuesdays from 16:00, listed as lasting 5 hours, from 22 December 2026 through 2 March 2027, on the Fadail–Piz Scalottas route.
+fee: free
+fee_summary: The resort says use of this ski-touring piste is free (kostenlos). The page does not state a fee for any other piste.
+tour_nights:
+  - date: null
+    weekday: tuesday
+    start_time: 16:00
+    end_time: null
+    valid_from: 2026-12-22
+    valid_until: 2027-03-02
+    summary: Every Tuesday from 22 December 2026 through 2 March 2027, starting at 16:00 and listed as lasting 5 hours, on the marked route from Fadail to Piz Scalottas. A headlamp is required. The page says the event can be cancelled in the winter sports report. An end clock time of 21:00 is not printed on this page.
+    source_url: https://arosalenzerheide.swiss/de/Skigebiet/Bergerlebnisse/Winterbergerlebnisse/Skitouren-Abend-am-Scalottas_ed_24963274
+osm_site_relation_id: 7119568
+sources:
+  - url: https://www.openstreetmap.org/relation/7119568
+    title: OpenStreetMap relation 7119568 (Arosa Lenzerheide)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.7523&lon=9.5927&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://arosalenzerheide.swiss/de/Skigebiet/Bergerlebnisse/Winterbergerlebnisse/Skitouren-Abend-am-Scalottas_ed_24963274
+    title: Skitouren-Abend am Scalottas | Arosa Lenzerheide
+    accessed: 2026-11-28
+    supports:
+      - name
+      - allowed
+      - hours
+      - fee
+      - tour_nights
+notes: The page gives the operator address Lenzerheide Bergbahnen AG, Voa Principala 80, 7078 Lenzerheide/Lai. Bergrestaurant Piz Scalottas is open with a reduced menu and last service at 20:30; that is a restaurant time. Use is at one's own risk, on the marked route, single file at the edge.
+last_verified: 2026-11-28

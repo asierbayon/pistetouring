@@ -12624,7 +12624,9 @@
         "osm_type": "way",
         "osm_id": 55888117,
         "name": "Gletscherabfahrt",
-        "resort_ids": [],
+        "resort_ids": [
+          "diavolezza"
+        ],
         "license": "ODbL"
       }
     },
@@ -16313,7 +16315,9 @@
         "osm_type": "way",
         "osm_id": 103548288,
         "name": "Stützalp",
-        "resort_ids": [],
+        "resort_ids": [
+          "parsenn"
+        ],
         "license": "ODbL"
       }
     },

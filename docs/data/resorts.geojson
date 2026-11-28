@@ -11,6 +11,72 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.5587618,
+          46.4927213
+        ]
+      },
+      "properties": {
+        "id": "adelboden",
+        "name": "Adelboden",
+        "canton": "BE",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Adelboden&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6104911,
+          46.5127179
+        ]
+      },
+      "properties": {
+        "id": "airolo",
+        "name": "Airolo Pesciüm",
+        "canton": "TI",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9053669",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5948148,
+          46.6340499
+        ]
+      },
+      "properties": {
+        "id": "andermatt",
+        "name": "Andermatt",
+        "canton": "UR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Andermatt&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.3989488,
           46.2970711
         ]
@@ -26,6 +92,50 @@
         "coordinate_license": "ODbL",
         "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Anz%C3%A8re&format=jsonv2&countrycodes=ch&limit=3",
         "website": "https://www.anzere.ch/de/aktivitaten/winteraktivitaeten/winterliche-erlebnisse/nacht-skitouren/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5927036,
+          46.7522834
+        ]
+      },
+      "properties": {
+        "id": "arosa-lenzerheide",
+        "name": "Arosa Lenzerheide",
+        "canton": "GR",
+        "allowed": "restricted",
+        "fee": "free",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/7119568",
+        "website": "https://arosalenzerheide.swiss/de/Skigebiet/Bergerlebnisse/Winterbergerlebnisse/Skitouren-Abend-am-Scalottas_ed_24963274"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0010448,
+          47.2819279
+        ]
+      },
+      "properties": {
+        "id": "atzmaennig",
+        "name": "Atzmännig",
+        "canton": "SG",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9255583",
+        "website": null
       }
     },
     {
@@ -69,6 +179,94 @@
         "last_verified": "2026-11-28",
         "coordinate_license": "ODbL",
         "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Bettmeralp&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9934729,
+          46.9528483
+        ]
+      },
+      "properties": {
+        "id": "braunwald",
+        "name": "Braunwald",
+        "canton": "GL",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9051525",
+        "website": "https://braunwald.ch/de/winter/skitouren.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0806915,
+          46.7888842
+        ]
+      },
+      "properties": {
+        "id": "brigels",
+        "name": "Brigels-Waltensburg-Andiast",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9050228",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0181876,
+          47.1240681
+        ]
+      },
+      "properties": {
+        "id": "bugnenets",
+        "name": "Bugnenets-Savagnières",
+        "canton": "BE",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9387991",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.821543,
+          46.5030128
+        ]
+      },
+      "properties": {
+        "id": "cari",
+        "name": "Cari",
+        "canton": "TI",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9145890",
         "website": null
       }
     },
@@ -121,6 +319,94 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.1963843,
+          46.628613
+        ]
+      },
+      "properties": {
+        "id": "charmey",
+        "name": "Charmey",
+        "canton": "FR",
+        "allowed": "no",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9363438",
+        "website": "https://www.charmey.ch/de/aktivitaeten/skitouren/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7842607,
+          46.1989059
+        ]
+      },
+      "properties": {
+        "id": "cimetta",
+        "name": "Cimetta",
+        "canton": "TI",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9145889",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8062621,
+          46.4464362
+        ]
+      },
+      "properties": {
+        "id": "corvatsch",
+        "name": "Corvatsch-Furtschellas",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9056262",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8207084,
+          46.5100804
+        ]
+      },
+      "properties": {
+        "id": "corviglia",
+        "name": "Corviglia",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9061197",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.4955026,
           46.3345738
         ]
@@ -143,6 +429,138 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.9772995,
+          46.4281495
+        ]
+      },
+      "properties": {
+        "id": "diavolezza",
+        "name": "Diavolezza-Lagalb",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9061196",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8552112,
+          46.7051061
+        ]
+      },
+      "properties": {
+        "id": "disentis",
+        "name": "Disentis/Mustér",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Disentis&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4157205,
+          47.2893233
+        ]
+      },
+      "properties": {
+        "id": "ebenalp",
+        "name": "Ebenalp-Horn",
+        "canton": "AI",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/19451117",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1486113,
+          46.9207475
+        ]
+      },
+      "properties": {
+        "id": "elm",
+        "name": "Elm",
+        "canton": "GL",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9051526",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4003681,
+          46.7934512
+        ]
+      },
+      "properties": {
+        "id": "engelberg",
+        "name": "Engelberg Titlis",
+        "canton": "NW",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9202820",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2686924,
+          47.0860593
+        ]
+      },
+      "properties": {
+        "id": "flumserberg",
+        "name": "Flumserberg",
+        "canton": "SG",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9053173",
+        "website": "https://www.flumserberg.ch/skitouren"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.8575062,
           46.1925237
         ]
@@ -157,6 +575,160 @@
         "last_verified": "2026-11-28",
         "coordinate_license": "ODbL",
         "coordinate_source_url": "https://www.openstreetmap.org/relation/9142702",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9756204,
+          46.5991413
+        ]
+      },
+      "properties": {
+        "id": "grindelwald-wengen",
+        "name": "Grindelwald - Wengen (Kleine Scheidegg - Männlichen)",
+        "canton": "BE",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/3412584",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6399625,
+          46.9575467
+        ]
+      },
+      "properties": {
+        "id": "gruesch-danusa",
+        "name": "Grüsch-Danusa",
+        "canton": "GR",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9052147",
+        "website": "https://www.gruesch-danusa.ch/skitouren"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7882846,
+          47.0152798
+        ]
+      },
+      "properties": {
+        "id": "hoch-ybrig",
+        "name": "Hoch-Ybrig",
+        "canton": "SZ",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/8033576",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2866523,
+          46.602402
+        ]
+      },
+      "properties": {
+        "id": "jaun",
+        "name": "Jaun-Gastlosen",
+        "canton": "FR",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/4772764",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4741614,
+          46.9391136
+        ]
+      },
+      "properties": {
+        "id": "klewenalp",
+        "name": "Klewenalp",
+        "canton": "NW",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Klewenalp&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3454684,
+          47.3057086
+        ]
+      },
+      "properties": {
+        "id": "kronberg",
+        "name": "Kronberg",
+        "canton": "AI",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/6051280",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1675811,
+          46.6783516
+        ]
+      },
+      "properties": {
+        "id": "la-berra",
+        "name": "La Berra",
+        "canton": "FR",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9363437",
         "website": null
       }
     },
@@ -187,6 +759,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.2213139,
+          46.8422677
+        ]
+      },
+      "properties": {
+        "id": "laax",
+        "name": "Laax",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/3578610",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.7703978,
           46.416415
         ]
@@ -201,6 +795,72 @@
         "last_verified": "2026-11-28",
         "coordinate_license": "ODbL",
         "coordinate_source_url": "https://www.openstreetmap.org/relation/15310723",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4437345,
+          46.4579692
+        ]
+      },
+      "properties": {
+        "id": "lenk",
+        "name": "Lenk im Simmental",
+        "canton": "BE",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Lenk+im+Simmental&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1566435,
+          46.3511021
+        ]
+      },
+      "properties": {
+        "id": "les-diablerets",
+        "name": "Les Diablerets",
+        "canton": "VD",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Les+Diablerets&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9482386,
+          46.5148059
+        ]
+      },
+      "properties": {
+        "id": "les-paccots",
+        "name": "Les Paccots",
+        "canton": "FR",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9364494",
         "website": null
       }
     },
@@ -231,6 +891,94 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.0148403,
+          46.3438701
+        ]
+      },
+      "properties": {
+        "id": "leysin",
+        "name": "Leysin",
+        "canton": "VD",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Leysin&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2183749,
+          46.7475462
+        ]
+      },
+      "properties": {
+        "id": "meiringen-hasliberg",
+        "name": "Meiringen - Hasliberg",
+        "canton": "BE",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/3578623",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2930969,
+          46.7776248
+        ]
+      },
+      "properties": {
+        "id": "melchsee-frutt",
+        "name": "Melchsee-Frutt",
+        "canton": "OW",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9202821",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0215725,
+          46.5545728
+        ]
+      },
+      "properties": {
+        "id": "moleson",
+        "name": "Moléson",
+        "canton": "FR",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9358658",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.8581016,
           46.2376589
         ]
@@ -245,6 +993,50 @@
         "last_verified": "2026-11-28",
         "coordinate_license": "ODbL",
         "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Morgins&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.871145,
+          46.5750204
+        ]
+      },
+      "properties": {
+        "id": "muerren",
+        "name": "Mürren/Schilthorn",
+        "canton": "BE",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/3412585",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8944708,
+          46.4660804
+        ]
+      },
+      "properties": {
+        "id": "nara",
+        "name": "Nara",
+        "canton": "TI",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9145891",
         "website": null
       }
     },
@@ -297,6 +1089,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.1346394,
+          46.7256285
+        ]
+      },
+      "properties": {
+        "id": "obersaxen",
+        "name": "Obersaxen",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9050227",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.1723377,
           46.1989846
         ]
@@ -311,6 +1125,116 @@
         "last_verified": "2026-11-28",
         "coordinate_license": "ODbL",
         "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Ovronnaz&format=jsonv2&countrycodes=ch&limit=3",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8318863,
+          46.8603915
+        ]
+      },
+      "properties": {
+        "id": "parsenn",
+        "name": "Parsenn",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/5974629",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4418749,
+          47.0039673
+        ]
+      },
+      "properties": {
+        "id": "pizol",
+        "name": "Pizol",
+        "canton": "SG",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9051527",
+        "website": "https://pizol.com/winter/skitouren/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9713155,
+          46.5422888
+        ]
+      },
+      "properties": {
+        "id": "rathvel",
+        "name": "Rathvel",
+        "canton": "FR",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9364490",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4687338,
+          47.044641
+        ]
+      },
+      "properties": {
+        "id": "rigi",
+        "name": "Rigi",
+        "canton": "LU",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/14360199",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9617301,
+          46.4413735
+        ]
+      },
+      "properties": {
+        "id": "rochers-de-naye",
+        "name": "Rochers-de-Naye",
+        "canton": "VD",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9364492",
         "website": null
       }
     },
@@ -355,6 +1279,204 @@
         "last_verified": "2026-11-28",
         "coordinate_license": "ODbL",
         "coordinate_source_url": "https://www.openstreetmap.org/relation/5976698",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5952784,
+          46.8575172
+        ]
+      },
+      "properties": {
+        "id": "sainte-croix",
+        "name": "Sainte-Croix - Les rasses",
+        "canton": "VD",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/2899124",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3600844,
+          46.9442417
+        ]
+      },
+      "properties": {
+        "id": "samnaun",
+        "name": "Samnaun",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Samnaun&format=jsonv2&countrycodes=ch&limit=1&addressdetails=1",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6516054,
+          47.0682051
+        ]
+      },
+      "properties": {
+        "id": "sattel-hochstuckli",
+        "name": "Sattel-Hochstuckli",
+        "canton": "SZ",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9080780",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5701353,
+          46.5652384
+        ]
+      },
+      "properties": {
+        "id": "savognin",
+        "name": "Savognin",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/6720604",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3025768,
+          46.6582926
+        ]
+      },
+      "properties": {
+        "id": "schwarzsee",
+        "name": "Schwarzsee",
+        "canton": "FR",
+        "allowed": "restricted",
+        "fee": "unknown",
+        "has_tour_night": true,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9363436",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2894448,
+          46.8195879
+        ]
+      },
+      "properties": {
+        "id": "scuol",
+        "name": "Scuol Motta Naluns",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/3498298",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.0343918,
+          46.8086289
+        ]
+      },
+      "properties": {
+        "id": "soerenberg",
+        "name": "Sörenberg",
+        "canton": "LU",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/5637888",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6593219,
+          46.9734171
+        ]
+      },
+      "properties": {
+        "id": "stoos",
+        "name": "Stoos",
+        "canton": "SZ",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/5998395",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1354347,
+          46.60176
+        ]
+      },
+      "properties": {
+        "id": "vals",
+        "name": "Vals",
+        "canton": "GR",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/9051528",
         "website": null
       }
     },
@@ -421,6 +1543,50 @@
         "last_verified": "2026-11-28",
         "coordinate_license": "ODbL",
         "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Veysonnaz&format=jsonv2&countrycodes=ch&limit=1&addressdetails=1",
+        "website": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.055331,
+          46.2977636
+        ]
+      },
+      "properties": {
+        "id": "villars",
+        "name": "Villars-sur-Ollon",
+        "canton": "VD",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://nominatim.openstreetmap.org/search?q=Villars-sur-Ollon&format=jsonv2&countrycodes=ch&limit=3",
+        "website": "https://www.tvgd.ch/de-DE/skitouren/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3485914,
+          47.1800831
+        ]
+      },
+      "properties": {
+        "id": "wildhaus",
+        "name": "Wildhaus",
+        "canton": "SG",
+        "allowed": "unknown",
+        "fee": "unknown",
+        "has_tour_night": false,
+        "last_verified": "2026-11-28",
+        "coordinate_license": "ODbL",
+        "coordinate_source_url": "https://www.openstreetmap.org/relation/12018854",
         "website": null
       }
     },

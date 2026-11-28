@@ -1,0 +1,48 @@
+id: schwarzsee
+name: Schwarzsee
+canton: FR
+website: null
+coordinates:
+  lat: 46.6582926
+  lon: 7.3025768
+  source_url: https://www.openstreetmap.org/relation/9363436
+  source_note: OpenStreetMap relation 9363436 (site=piste, name "Schwarzsee"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: restricted
+allowed_summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Schwarzsee, Riggisalp blue and red pistes, is listed on Monday from 17:00 to 21:30. Other evenings are not allowed. Daytime use is something the page says tourers should avoid.
+allowed_hours: Monday 17:00–21:30 on the Riggisalp blue and red pistes, in the programme labelled winter 2025/2026.
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: monday
+    start_time: 17:00
+    end_time: 21:30
+    valid_from: null
+    valid_until: null
+    summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Monday 17:00–21:30 on the Riggisalp blue and red pistes. Other evenings are stated as not allowed.
+    source_url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+osm_site_relation_id: 9363436
+sources:
+  - url: https://www.openstreetmap.org/relation/9363436
+    title: OpenStreetMap relation 9363436 (Schwarzsee)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.6583&lon=7.3026&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+    title: Abendliches Skitourenfahren in den Voralpen | La Gruyère
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - allowed
+      - hours
+      - tour_nights
+notes: A fee is not stated. The OpenStreetMap site name is Schwarzsee.
+last_verified: 2026-11-28

@@ -1,0 +1,36 @@
+id: scuol
+name: Scuol Motta Naluns
+canton: GR
+website: null
+coordinates:
+  lat: 46.8195879
+  lon: 10.2894448
+  source_url: https://www.openstreetmap.org/relation/3498298
+  source_note: OpenStreetMap relation 3498298 (site=piste, name "Scuol Motta Naluns"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: 3498298
+sources:
+  - url: https://www.openstreetmap.org/relation/3498298
+    title: OpenStreetMap relation 3498298 (Scuol Motta Naluns)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.8196&lon=10.2894&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.bergbahnen-scuol.ch/de/winter/skigebiet-scuol-motta-naluns
+    title: Skigebiet Scuol Motta Naluns
+    accessed: 2026-11-28
+    supports:
+      - name
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Scuol Motta Naluns. The winter area page describes downhill pistes and a night-sledding run. A menu label names an event about night sledding and ski tours in Ftan without stating a piste-uphill rule, so that label is not stored as a rule.
+last_verified: 2026-11-28

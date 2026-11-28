@@ -1,0 +1,27 @@
+id: samnaun
+name: Samnaun
+canton: GR
+website: null
+coordinates:
+  lat: 46.9442417
+  lon: 10.3600844
+  source_url: https://nominatim.openstreetmap.org/search?q=Samnaun&format=jsonv2&countrycodes=ch&limit=1&addressdetails=1
+  source_note: Nominatim search for Samnaun on 2026-11-28 returned OpenStreetMap relation 1684151 (administrative) in Grisons. This is the municipality centroid, not a piste-site centre.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Samnaun&format=jsonv2&countrycodes=ch&limit=1&addressdetails=1
+    title: Nominatim search for Samnaun
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - coordinates
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site=piste relation named Silvretta Arena Ischgl/Samnaun has its centre in Tyrol in the same extract, so that centre was not used as a Swiss coordinate and its ways were not linked to this record.
+last_verified: 2026-11-28

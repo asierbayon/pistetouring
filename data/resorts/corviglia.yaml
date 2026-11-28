@@ -1,0 +1,31 @@
+id: corviglia
+name: Corviglia
+canton: GR
+website: null
+coordinates:
+  lat: 46.5100804
+  lon: 9.8207084
+  source_url: https://www.openstreetmap.org/relation/9061197
+  source_note: OpenStreetMap relation 9061197 (site=piste, name "Corviglia"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: 9061197
+sources:
+  - url: https://www.openstreetmap.org/relation/9061197
+    title: OpenStreetMap relation 9061197 (Corviglia)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.5101&lon=9.8207&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.
+last_verified: 2026-11-28

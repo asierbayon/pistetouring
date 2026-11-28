@@ -4,26 +4,157 @@
 */
 window.PISTETOURING_ATLAS = {
   "stats": {
-    "resorts": 20,
+    "resorts": 73,
     "allowed": {
       "yes": 0,
-      "no": 0,
-      "restricted": 9,
-      "unknown": 11
+      "no": 1,
+      "restricted": 20,
+      "unknown": 52
     },
     "fee": {
-      "free": 0,
+      "free": 1,
       "ticket": 0,
-      "unknown": 20
+      "unknown": 72
     },
-    "with_sourced_tour_night": 9,
-    "with_linked_ascent_route": 2,
+    "with_sourced_tour_night": 19,
+    "with_linked_ascent_route": 4,
     "ascent_route_features": 495,
-    "linked_ascent_route_features": 4,
+    "linked_ascent_route_features": 6,
     "overpass_retrieved": "2026-11-28",
     "osm_data_timestamp": "2026-11-28T09:45:06Z"
   },
   "resorts": [
+    {
+      "id": "adelboden",
+      "name": "Adelboden",
+      "canton": "BE",
+      "website": null,
+      "coordinates": {
+        "lat": 46.4927213,
+        "lon": 7.5587618,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Adelboden&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Adelboden on 2026-11-28 returned OpenStreetMap relation 1682357 (administrative). This is the municipality centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Adelboden&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Adelboden\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.4927213&lon=7.5587618&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. An alpine-school page lists guided backcountry tours and is not used as a piste rule. No site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "airolo",
+      "name": "Airolo Pesciüm",
+      "canton": "TI",
+      "website": null,
+      "coordinates": {
+        "lat": 46.5127179,
+        "lon": 8.6104911,
+        "source_url": "https://www.openstreetmap.org/relation/9053669",
+        "source_note": "OpenStreetMap relation 9053669 (site=piste, name \"Airolo Pesciüm\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9053669,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9053669",
+          "title": "OpenStreetMap relation 9053669 (Airolo Pesciüm)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.5127&lon=8.6105&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Airolo Pesciüm.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "andermatt",
+      "name": "Andermatt",
+      "canton": "UR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.6340499,
+        "lon": 8.5948148,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Andermatt&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Andermatt on 2026-11-28 returned OpenStreetMap relation 1683057 (administrative). This is the municipality centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Andermatt&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Andermatt\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.6340499&lon=8.5948148&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.andermatt-sedrun-disentis.ch/andermatt/de/pages/skitouren",
+          "title": "Skitouren | Andermatt-Urserntal Tourismus",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The tourism page opened the same day describes off-piste ski tours, avalanche equipment, and the Urner Haute Route. It does not state an uphill-on-piste rule. No site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
     {
       "id": "anzere",
       "name": "Anzère",
@@ -86,6 +217,111 @@ window.PISTETOURING_ATLAS = {
         }
       ],
       "notes": "The Valais tourism roundup also lists Anzère on Wednesday evenings and says the last descent is at 21:30, with the offer starting at the end of December. The resort page opened the same day gives the dates and 16:00–22:00, so the structured fields follow the resort page. No fee is stated. The coordinate is the village centroid; no site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "arosa-lenzerheide",
+      "name": "Arosa Lenzerheide",
+      "canton": "GR",
+      "website": "https://arosalenzerheide.swiss/de/Skigebiet/Bergerlebnisse/Winterbergerlebnisse/Skitouren-Abend-am-Scalottas_ed_24963274",
+      "coordinates": {
+        "lat": 46.7522834,
+        "lon": 9.5927036,
+        "source_url": "https://www.openstreetmap.org/relation/7119568",
+        "source_note": "OpenStreetMap relation 7119568 (site=piste, name \"Arosa Lenzerheide\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "A marked tour from Fadail to Piz Scalottas is opened on Tuesday evenings. The page says all pistes are otherwise closed after operations for grooming, and that this route is the exception. It does not state a general daytime rule for the whole area.",
+      "allowed_hours": "Tuesdays from 16:00, listed as lasting 5 hours, from 22 December 2026 through 2 March 2027, on the Fadail–Piz Scalottas route.",
+      "fee": "free",
+      "fee_summary": "The resort says use of this ski-touring piste is free (kostenlos). The page does not state a fee for any other piste.",
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "tuesday",
+          "start_time": "16:00",
+          "end_time": null,
+          "valid_from": "2026-12-22",
+          "valid_until": "2027-03-02",
+          "summary": "Every Tuesday from 22 December 2026 through 2 March 2027, starting at 16:00 and listed as lasting 5 hours, on the marked route from Fadail to Piz Scalottas. A headlamp is required. The page says the event can be cancelled in the winter sports report. An end clock time of 21:00 is not printed on this page.",
+          "source_url": "https://arosalenzerheide.swiss/de/Skigebiet/Bergerlebnisse/Winterbergerlebnisse/Skitouren-Abend-am-Scalottas_ed_24963274"
+        }
+      ],
+      "osm_site_relation_id": 7119568,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/7119568",
+          "title": "OpenStreetMap relation 7119568 (Arosa Lenzerheide)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.7523&lon=9.5927&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://arosalenzerheide.swiss/de/Skigebiet/Bergerlebnisse/Winterbergerlebnisse/Skitouren-Abend-am-Scalottas_ed_24963274",
+          "title": "Skitouren-Abend am Scalottas | Arosa Lenzerheide",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "allowed",
+            "hours",
+            "fee",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "The page gives the operator address Lenzerheide Bergbahnen AG, Voa Principala 80, 7078 Lenzerheide/Lai. Bergrestaurant Piz Scalottas is open with a reduced menu and last service at 20:30; that is a restaurant time. Use is at one's own risk, on the marked route, single file at the edge.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "atzmaennig",
+      "name": "Atzmännig",
+      "canton": "SG",
+      "website": null,
+      "coordinates": {
+        "lat": 47.2819279,
+        "lon": 9.0010448,
+        "source_url": "https://www.openstreetmap.org/relation/9255583",
+        "source_note": "OpenStreetMap relation 9255583 (site=piste, name \"Atzmännig\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9255583,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9255583",
+          "title": "OpenStreetMap relation 9255583 (Atzmännig)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=47.2819&lon=9.001&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. Nominatim places this site centre in St. Gallen.",
       "last_verified": "2026-11-28"
     },
     {
@@ -168,6 +404,180 @@ window.PISTETOURING_ATLAS = {
         }
       ],
       "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort. The coordinate is the OpenStreetMap place returned by the cited Nominatim search (village, municipality, or station), not a piste-site centre. No site=piste relation from the 2026-11-28 Overpass extract was tied to this record, so no ascent line is linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "braunwald",
+      "name": "Braunwald",
+      "canton": "GL",
+      "website": "https://braunwald.ch/de/winter/skitouren.html",
+      "coordinates": {
+        "lat": 46.9528483,
+        "lon": 8.9934729,
+        "source_url": "https://www.openstreetmap.org/relation/9051525",
+        "source_note": "OpenStreetMap relation 9051525 (site=piste, name \"Braunwald\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "On selected dates, which the page does not list, pistes 1 and 9 are open to ski tourers from 19:00 to 21:30. The page says those pistes should be used only on the official dates after piste closing, because winch cables are in use at night. A daytime rule and the actual dates are not stated.",
+      "allowed_hours": "Selected dates, not listed on the page: pistes 1 and 9 from 19:00 to 21:30.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9051525,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9051525",
+          "title": "OpenStreetMap relation 9051525 (Braunwald)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.9528&lon=8.9935&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://braunwald.ch/de/winter/skitouren.html",
+          "title": "Skitouren - Braunwald",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "allowed",
+            "hours"
+          ]
+        }
+      ],
+      "notes": "No weekday or calendar date is published, so there is no tour-night entry and nothing is written to the calendar. The guest information address on the page is Dorfstrasse 5, CH-8784 Braunwald. A fee is not stated.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "brigels",
+      "name": "Brigels-Waltensburg-Andiast",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.7888842,
+        "lon": 9.0806915,
+        "source_url": "https://www.openstreetmap.org/relation/9050228",
+        "source_note": "OpenStreetMap relation 9050228 (site=piste, name \"Brigels-Waltensburg-Andiast\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9050228,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9050228",
+          "title": "OpenStreetMap relation 9050228 (Brigels-Waltensburg-Andiast)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.7889&lon=9.0807&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Brigels-Waltensburg-Andiast.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "bugnenets",
+      "name": "Bugnenets-Savagnières",
+      "canton": "BE",
+      "website": null,
+      "coordinates": {
+        "lat": 47.1240681,
+        "lon": 7.0181876,
+        "source_url": "https://www.openstreetmap.org/relation/9387991",
+        "source_note": "OpenStreetMap relation 9387991 (site=piste, name \"Bugnenets-Savagnières\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9387991,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9387991",
+          "title": "OpenStreetMap relation 9387991 (Bugnenets-Savagnières)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=47.1241&lon=7.0182&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Bugnenets-Savagnières.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "cari",
+      "name": "Cari",
+      "canton": "TI",
+      "website": null,
+      "coordinates": {
+        "lat": 46.5030128,
+        "lon": 8.821543,
+        "source_url": "https://www.openstreetmap.org/relation/9145890",
+        "source_note": "OpenStreetMap relation 9145890 (site=piste, name \"Cari\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9145890,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9145890",
+          "title": "OpenStreetMap relation 9145890 (Cari)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.503&lon=8.8215&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
       "last_verified": "2026-11-28"
     },
     {
@@ -275,6 +685,179 @@ window.PISTETOURING_ATLAS = {
       "last_verified": "2026-11-28"
     },
     {
+      "id": "charmey",
+      "name": "Charmey",
+      "canton": "FR",
+      "website": "https://www.charmey.ch/de/aktivitaeten/skitouren/",
+      "coordinates": {
+        "lat": 46.628613,
+        "lon": 7.1963843,
+        "source_url": "https://www.openstreetmap.org/relation/9363438",
+        "source_note": "OpenStreetMap relation 9363438 (site=piste, name \"Charmey\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "no",
+      "allowed_summary": "The resort FAQ says ski pistes are forbidden to ski tourers both during the day and in the evening, and tells people to use the marked routes instead.",
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9363438,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9363438",
+          "title": "OpenStreetMap relation 9363438 (Charmey)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.6286&lon=7.1964&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.charmey.ch/de/aktivitaeten/skitouren/",
+          "title": "Skitouren - Charmey",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "allowed"
+          ]
+        }
+      ],
+      "notes": "The same page says the marked routes La Scie and Vitaski are freely accessible, with an optional Twint contribution from CHF 6 for one day, CHF 10 for two days, CHF 30 for five days, or CHF 99 for a season. Those routes are described as not secured and are not ski pistes; the FAQ separates them from piste ascent. La Gruyère Tourisme still lists Charmey, Le Ganet, on several evenings in a programme labelled winter 2025/2026. That listing conflicts with the resort FAQ opened the same day, so it is not stored as a tour night. No mandatory piste fee is stated because piste ascent is forbidden.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "cimetta",
+      "name": "Cimetta",
+      "canton": "TI",
+      "website": null,
+      "coordinates": {
+        "lat": 46.1989059,
+        "lon": 8.7842607,
+        "source_url": "https://www.openstreetmap.org/relation/9145889",
+        "source_note": "OpenStreetMap relation 9145889 (site=piste, name \"Cimetta\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9145889,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9145889",
+          "title": "OpenStreetMap relation 9145889 (Cimetta)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.1989&lon=8.7843&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Cimetta.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "corvatsch",
+      "name": "Corvatsch-Furtschellas",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.4464362,
+        "lon": 9.8062621,
+        "source_url": "https://www.openstreetmap.org/relation/9056262",
+        "source_note": "OpenStreetMap relation 9056262 (site=piste, name \"Corvatsch-Furtschellas\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9056262,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9056262",
+          "title": "OpenStreetMap relation 9056262 (Corvatsch-Furtschellas)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.4464&lon=9.8063&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Corvatsch-Furtschellas.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "corviglia",
+      "name": "Corviglia",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.5100804,
+        "lon": 9.8207084,
+        "source_url": "https://www.openstreetmap.org/relation/9061197",
+        "source_note": "OpenStreetMap relation 9061197 (site=piste, name \"Corviglia\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9061197,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9061197",
+          "title": "OpenStreetMap relation 9061197 (Corviglia)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.5101&lon=9.8207&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
       "id": "crans-montana",
       "name": "Crans-Montana",
       "canton": "VS",
@@ -316,6 +899,282 @@ window.PISTETOURING_ATLAS = {
       "last_verified": "2026-11-28"
     },
     {
+      "id": "diavolezza",
+      "name": "Diavolezza-Lagalb",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.4281495,
+        "lon": 9.9772995,
+        "source_url": "https://www.openstreetmap.org/relation/9061196",
+        "source_note": "OpenStreetMap relation 9061196 (site=piste, name \"Diavolezza-Lagalb\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9061196,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9061196",
+          "title": "OpenStreetMap relation 9061196 (Diavolezza-Lagalb)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.4281&lon=9.9773&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Diavolezza-Lagalb.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "disentis",
+      "name": "Disentis/Mustér",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.7051061,
+        "lon": 8.8552112,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Disentis&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Disentis on 2026-11-28 returned OpenStreetMap node 3156558654 (station). This is a station centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Disentis&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Disentis\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.7051061&lon=8.8552112&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. No site=piste relation for Disentis was in the 2026-11-28 extract, so no ascent line is linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "ebenalp",
+      "name": "Ebenalp-Horn",
+      "canton": "AI",
+      "website": null,
+      "coordinates": {
+        "lat": 47.2893233,
+        "lon": 9.4157205,
+        "source_url": "https://www.openstreetmap.org/relation/19451117",
+        "source_note": "OpenStreetMap relation 19451117 (site=piste, name \"Ebenalp-Horn\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 19451117,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/19451117",
+          "title": "OpenStreetMap relation 19451117 (Ebenalp-Horn)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=47.2893&lon=9.4157&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "elm",
+      "name": "Elm",
+      "canton": "GL",
+      "website": null,
+      "coordinates": {
+        "lat": 46.9207475,
+        "lon": 9.1486113,
+        "source_url": "https://www.openstreetmap.org/relation/9051526",
+        "source_note": "OpenStreetMap relation 9051526 (site=piste, name \"Elm\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9051526,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9051526",
+          "title": "OpenStreetMap relation 9051526 (Elm)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.9207&lon=9.1486&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "engelberg",
+      "name": "Engelberg Titlis",
+      "canton": "NW",
+      "website": null,
+      "coordinates": {
+        "lat": 46.7934512,
+        "lon": 8.4003681,
+        "source_url": "https://www.openstreetmap.org/relation/9202820",
+        "source_note": "OpenStreetMap relation 9202820 (site=piste, name \"Engelberg Titlis\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9202820,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9202820",
+          "title": "OpenStreetMap relation 9202820 (Engelberg Titlis)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.7935&lon=8.4004&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.engelberg.ch/winter/skitouren-freeride/",
+          "title": "Freeride und Skitouren in Engelberg",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. Nominatim places this site centre in Nidwalden. The Engelberg page opened the same day describes off-piste freeride and hut-to-hut tours, not an uphill-on-piste rule.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "flumserberg",
+      "name": "Flumserberg",
+      "canton": "SG",
+      "website": "https://www.flumserberg.ch/skitouren",
+      "coordinates": {
+        "lat": 47.0860593,
+        "lon": 9.2686924,
+        "source_url": "https://www.openstreetmap.org/relation/9053173",
+        "source_note": "OpenStreetMap relation 9053173 (site=piste, name \"Flumserberg\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "Uphill travel is allowed only on Spiga pistes 1 and 1a between Tannenheim, Spiga/Prodalp, and Prodkamm. All other pistes are closed to ski tourers day and night. Ascent is single file at the piste edge.",
+      "allowed_hours": "Pistes 1 and 1a are closed from 17:00 to 08:00 Friday through Wednesday, and from 21:00 on Thursday. On Thursday they stay open until 21:00, including for night tours from Tannenheim via Spiga to Prodkamm.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "thursday",
+          "start_time": null,
+          "end_time": "21:00",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "Spiga pistes 1 and 1a, Tannenheim via Spiga to Prodkamm, are open on Thursday until 21:00. The page does not state a clock time when the Thursday night opening starts, or a season start or end. Other pistes are closed from 17:00.",
+          "source_url": "https://www.flumserberg.ch/skitouren"
+        }
+      ],
+      "osm_site_relation_id": 9053173,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9053173",
+          "title": "OpenStreetMap relation 9053173 (Flumserberg)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=47.0861&lon=9.2687&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.flumserberg.ch/skitouren",
+          "title": "Ski- und Snowboardtouren am Flumserberg",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "The page does not state a fee. It says the daytime offer runs from the opening of pistes 1 and 1a until their last operating day of the winter, without giving those dates. A headlamp is required at night. The resort says ascent and descent are at one's own risk.",
+      "last_verified": "2026-11-28"
+    },
+    {
       "id": "graechen",
       "name": "Grächen",
       "canton": "VS",
@@ -354,6 +1213,401 @@ window.PISTETOURING_ATLAS = {
         }
       ],
       "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "grindelwald-wengen",
+      "name": "Grindelwald - Wengen (Kleine Scheidegg - Männlichen)",
+      "canton": "BE",
+      "website": null,
+      "coordinates": {
+        "lat": 46.5991413,
+        "lon": 7.9756204,
+        "source_url": "https://www.openstreetmap.org/relation/3412584",
+        "source_note": "OpenStreetMap relation 3412584 (site=piste, name \"Grindelwald - Wengen (Kleine Scheidegg - Männlichen)\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 3412584,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/3412584",
+          "title": "OpenStreetMap relation 3412584 (Grindelwald - Wengen (Kleine Scheidegg - Männlichen))",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.5991&lon=7.9756&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Grindelwald - Wengen (Kleine Scheidegg - Männlichen).",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "gruesch-danusa",
+      "name": "Grüsch-Danusa",
+      "canton": "GR",
+      "website": "https://www.gruesch-danusa.ch/skitouren",
+      "coordinates": {
+        "lat": 46.9575467,
+        "lon": 9.6399625,
+        "source_url": "https://www.openstreetmap.org/relation/9052147",
+        "source_note": "OpenStreetMap relation 9052147 (site=piste, name \"Grüsch-Danusa\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "During the winter season, secured pistes 4 and 10 may be used for ascent and descent on Thursday evenings from 17:00 to 21:00. On those evenings the other pistes are closed from 16:40 or 17:00 because of grooming. A general daytime rule is not stated.",
+      "allowed_hours": "Thursday 17:00–21:00 on pistes 4 and 10. On those evenings other pistes close from 16:40 or 17:00.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "thursday",
+          "start_time": "17:00",
+          "end_time": "21:00",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "Thursday 17:00–21:00 on secured pistes 4 and 10, from the valley station in Grüsch or from Cavadura, up to Schwänzelegg. The page does not publish the Thursday night's season start or end. The bergrestaurant is closed in the evening. Pistes are not lit.",
+          "source_url": "https://www.gruesch-danusa.ch/skitouren"
+        }
+      ],
+      "osm_site_relation_id": 9052147,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9052147",
+          "title": "OpenStreetMap relation 9052147 (Grüsch-Danusa)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.9575&lon=9.64&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.gruesch-danusa.ch/skitouren",
+          "title": "Skitouren - Grüsch Danusa",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "A status widget on the page says the offer is closed and opens on 7 January 2027. The widget is not explicitly tied to the Thursday night in the prose, so 7 January 2027 is not stored as valid_from. A fee is not stated. The page calls this a piste ski tour in Graubünden.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "hoch-ybrig",
+      "name": "Hoch-Ybrig",
+      "canton": "SZ",
+      "website": null,
+      "coordinates": {
+        "lat": 47.0152798,
+        "lon": 8.7882846,
+        "source_url": "https://www.openstreetmap.org/relation/8033576",
+        "source_note": "OpenStreetMap relation 8033576 (site=piste, name \"Hoch-Ybrig\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 8033576,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/8033576",
+          "title": "OpenStreetMap relation 8033576 (Hoch-Ybrig)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=47.0153&lon=8.7883&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "jaun",
+      "name": "Jaun-Gastlosen",
+      "canton": "FR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.602402,
+        "lon": 7.2866523,
+        "source_url": "https://www.openstreetmap.org/relation/4772764",
+        "source_note": "OpenStreetMap relation 4772764 (site=piste, name \"Jaun-Gastlosen Bergbahnen\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Jaun pistes 5, 12, and 11 are listed on Tuesday from 17:00 to 22:00. Other evenings are not allowed. Daytime use is something the page says tourers should avoid.",
+      "allowed_hours": "Tuesday 17:00–22:00 on pistes 5, 12, and 11, in the programme labelled winter 2025/2026.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "tuesday",
+          "start_time": "17:00",
+          "end_time": "22:00",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Tuesday 17:00–22:00 on pistes 5, 12, and 11. Other evenings are stated as not allowed.",
+          "source_url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/"
+        }
+      ],
+      "osm_site_relation_id": 4772764,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/4772764",
+          "title": "OpenStreetMap relation 4772764 (Jaun-Gastlosen Bergbahnen)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.6024&lon=7.2867&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/",
+          "title": "Abendliches Skitourenfahren in den Voralpen | La Gruyère",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "The OpenStreetMap site name is Jaun-Gastlosen Bergbahnen. The tourism page says Jaun. A fee is not stated.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "klewenalp",
+      "name": "Klewenalp",
+      "canton": "NW",
+      "website": null,
+      "coordinates": {
+        "lat": 46.9391136,
+        "lon": 8.4741614,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Klewenalp&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Klewenalp on 2026-11-28 returned OpenStreetMap node 249286987 (hamlet). This is the hamlet centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Klewenalp&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Klewenalp\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.9391136&lon=8.4741614&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. No site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "kronberg",
+      "name": "Kronberg",
+      "canton": "AI",
+      "website": null,
+      "coordinates": {
+        "lat": 47.3057086,
+        "lon": 9.3454684,
+        "source_url": "https://www.openstreetmap.org/relation/6051280",
+        "source_note": "OpenStreetMap relation 6051280 (site=piste, name \"Kronberg\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 6051280,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/6051280",
+          "title": "OpenStreetMap relation 6051280 (Kronberg)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=47.3057&lon=9.3455&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "la-berra",
+      "name": "La Berra",
+      "canton": "FR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.6783516,
+        "lon": 7.1675811,
+        "source_url": "https://www.openstreetmap.org/relation/9363437",
+        "source_note": "OpenStreetMap relation 9363437 (site=piste, name \"La Berra\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. La Berra, Le Brand–La Gormanda, is listed Monday to Friday from 17:00 to 22:30. Other evenings are not allowed. The page says tourers should stay off pistes during the day and does not publish a daytime ban with hours.",
+      "allowed_hours": "Monday to Friday 17:00–22:30 on Le Brand–La Gormanda, in the programme labelled winter 2025/2026. No calendar dates are published.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "monday",
+          "start_time": "17:00",
+          "end_time": "22:30",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. On this weekday, Le Brand–La Gormanda is listed from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime presence on pistes is described as something tourers should avoid, not as a separate ban with hours.",
+          "source_url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/"
+        },
+        {
+          "date": null,
+          "weekday": "tuesday",
+          "start_time": "17:00",
+          "end_time": "22:30",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. On this weekday, Le Brand–La Gormanda is listed from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime presence on pistes is described as something tourers should avoid, not as a separate ban with hours.",
+          "source_url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/"
+        },
+        {
+          "date": null,
+          "weekday": "wednesday",
+          "start_time": "17:00",
+          "end_time": "22:30",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. On this weekday, Le Brand–La Gormanda is listed from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime presence on pistes is described as something tourers should avoid, not as a separate ban with hours.",
+          "source_url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/"
+        },
+        {
+          "date": null,
+          "weekday": "thursday",
+          "start_time": "17:00",
+          "end_time": "22:30",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. On this weekday, Le Brand–La Gormanda is listed from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime presence on pistes is described as something tourers should avoid, not as a separate ban with hours.",
+          "source_url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/"
+        },
+        {
+          "date": null,
+          "weekday": "friday",
+          "start_time": "17:00",
+          "end_time": "22:30",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. On this weekday, Le Brand–La Gormanda is listed from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime presence on pistes is described as something tourers should avoid, not as a separate ban with hours.",
+          "source_url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/"
+        }
+      ],
+      "osm_site_relation_id": 9363437,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9363437",
+          "title": "OpenStreetMap relation 9363437 (La Berra)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.6784&lon=7.1676&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/",
+          "title": "Abendliches Skitourenfahren in den Voralpen | La Gruyère",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "The resort's own page was not the source of these hours. La Gruyère Tourisme is the cantonal destination organisation. Thursday is listed twice on the page with the same times and is stored once. A fee is not stated.",
       "last_verified": "2026-11-28"
     },
     {
@@ -420,6 +1674,47 @@ window.PISTETOURING_ATLAS = {
       "last_verified": "2026-11-28"
     },
     {
+      "id": "laax",
+      "name": "Laax",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.8422677,
+        "lon": 9.2213139,
+        "source_url": "https://www.openstreetmap.org/relation/3578610",
+        "source_note": "OpenStreetMap relation 3578610 (site=piste, name \"Laax\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 3578610,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/3578610",
+          "title": "OpenStreetMap relation 3578610 (Laax)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.8423&lon=9.2213&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
       "id": "lauchernalp",
       "name": "Lauchernalp",
       "canton": "VS",
@@ -461,6 +1756,152 @@ window.PISTETOURING_ATLAS = {
       "last_verified": "2026-11-28"
     },
     {
+      "id": "lenk",
+      "name": "Lenk im Simmental",
+      "canton": "BE",
+      "website": null,
+      "coordinates": {
+        "lat": 46.4579692,
+        "lon": 7.4437345,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Lenk+im+Simmental&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Lenk im Simmental on 2026-11-28 returned OpenStreetMap node 8131826725 (station). This is a station centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Lenk+im+Simmental&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Lenk im Simmental\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.4579692&lon=7.4437345&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. No site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "les-diablerets",
+      "name": "Les Diablerets",
+      "canton": "VD",
+      "website": null,
+      "coordinates": {
+        "lat": 46.3511021,
+        "lon": 7.1566435,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Les+Diablerets&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Les Diablerets on 2026-11-28 returned OpenStreetMap node 280841437 (village). This is the village centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Les+Diablerets&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Les Diablerets\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.3511021&lon=7.1566435&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. No site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "les-paccots",
+      "name": "Les Paccots",
+      "canton": "FR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.5148059,
+        "lon": 6.9482386,
+        "source_url": "https://www.openstreetmap.org/relation/9364494",
+        "source_note": "OpenStreetMap relation 9364494 (site=piste, name \"Les Paccots\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. The whole Les Paccots ski area is listed on Wednesday from 17:00 to 22:00. Other evenings are not allowed. Daytime use is something the page says tourers should avoid.",
+      "allowed_hours": "Wednesday 17:00–22:00 for the whole ski area, in the programme labelled winter 2025/2026.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "wednesday",
+          "start_time": "17:00",
+          "end_time": "22:00",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Wednesday 17:00–22:00 for the whole ski area. Other evenings are stated as not allowed.",
+          "source_url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/"
+        }
+      ],
+      "osm_site_relation_id": 9364494,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9364494",
+          "title": "OpenStreetMap relation 9364494 (Les Paccots)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.5148&lon=6.9482&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/",
+          "title": "Abendliches Skitourenfahren in den Voralpen | La Gruyère",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "A fee is not stated on the La Gruyère page. The OpenStreetMap site name is Les Paccots.",
+      "last_verified": "2026-11-28"
+    },
+    {
       "id": "leukerbad",
       "name": "Leukerbad - Gemmipass",
       "canton": "VS",
@@ -499,6 +1940,193 @@ window.PISTETOURING_ATLAS = {
         }
       ],
       "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is \"Leukerbad - Gemmipass\".",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "leysin",
+      "name": "Leysin",
+      "canton": "VD",
+      "website": null,
+      "coordinates": {
+        "lat": 46.3438701,
+        "lon": 7.0148403,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Leysin&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Leysin on 2026-11-28 returned OpenStreetMap relation 1685029 (administrative). This is the municipality centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Leysin&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Leysin\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.3438701&lon=7.0148403&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. No site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "meiringen-hasliberg",
+      "name": "Meiringen - Hasliberg",
+      "canton": "BE",
+      "website": null,
+      "coordinates": {
+        "lat": 46.7475462,
+        "lon": 8.2183749,
+        "source_url": "https://www.openstreetmap.org/relation/3578623",
+        "source_note": "OpenStreetMap relation 3578623 (site=piste, name \"Meiringen - Hasliberg\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 3578623,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/3578623",
+          "title": "OpenStreetMap relation 3578623 (Meiringen - Hasliberg)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.7475&lon=8.2184&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Meiringen - Hasliberg.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "melchsee-frutt",
+      "name": "Melchsee-Frutt",
+      "canton": "OW",
+      "website": null,
+      "coordinates": {
+        "lat": 46.7776248,
+        "lon": 8.2930969,
+        "source_url": "https://www.openstreetmap.org/relation/9202821",
+        "source_note": "OpenStreetMap relation 9202821 (site=piste, name \"Melchsee-Frutt\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9202821,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9202821",
+          "title": "OpenStreetMap relation 9202821 (Melchsee-Frutt)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.7776&lon=8.2931&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "moleson",
+      "name": "Moléson",
+      "canton": "FR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.5545728,
+        "lon": 7.0215725,
+        "source_url": "https://www.openstreetmap.org/relation/9358658",
+        "source_note": "OpenStreetMap relation 9358658 (site=piste, name \"Moléson\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. The whole Moléson ski area is listed on Friday from 17:00 to 22:30. Other evenings are not allowed. Daytime use is something the page says tourers should avoid.",
+      "allowed_hours": "Friday 17:00–22:30 for the whole ski area, in the programme labelled winter 2025/2026.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "friday",
+          "start_time": "17:00",
+          "end_time": "22:30",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Friday 17:00–22:30 for the whole ski area. Other evenings are stated as not allowed.",
+          "source_url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/"
+        }
+      ],
+      "osm_site_relation_id": 9358658,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9358658",
+          "title": "OpenStreetMap relation 9358658 (Moléson)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.5546&lon=7.0216&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/",
+          "title": "Abendliches Skitourenfahren in den Voralpen | La Gruyère",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "A German Wikipedia list of closed Swiss ski areas also names Moléson-sur-Gruyères. That conflict is not resolved here. The hours above are only what La Gruyère Tourisme still publishes, labelled winter 2025/2026. A fee is not stated.",
       "last_verified": "2026-11-28"
     },
     {
@@ -562,6 +2190,88 @@ window.PISTETOURING_ATLAS = {
         }
       ],
       "notes": "The village page retrieved from a Morgins URL on 2026-11-28 promotes a rando-parc for ski touring. It does not state piste hours, so it is not used as a rule source. No site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "muerren",
+      "name": "Mürren/Schilthorn",
+      "canton": "BE",
+      "website": null,
+      "coordinates": {
+        "lat": 46.5750204,
+        "lon": 7.871145,
+        "source_url": "https://www.openstreetmap.org/relation/3412585",
+        "source_note": "OpenStreetMap relation 3412585 (site=piste, name \"Mürren/Schilthorn\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 3412585,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/3412585",
+          "title": "OpenStreetMap relation 3412585 (Mürren/Schilthorn)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.575&lon=7.8711&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Mürren/Schilthorn.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "nara",
+      "name": "Nara",
+      "canton": "TI",
+      "website": null,
+      "coordinates": {
+        "lat": 46.4660804,
+        "lon": 8.8944708,
+        "source_url": "https://www.openstreetmap.org/relation/9145891",
+        "source_note": "OpenStreetMap relation 9145891 (site=piste, name \"Nara\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9145891,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9145891",
+          "title": "OpenStreetMap relation 9145891 (Nara)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.4661&lon=8.8945&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
       "last_verified": "2026-11-28"
     },
     {
@@ -691,6 +2401,47 @@ window.PISTETOURING_ATLAS = {
       "last_verified": "2026-11-28"
     },
     {
+      "id": "obersaxen",
+      "name": "Obersaxen",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.7256285,
+        "lon": 9.1346394,
+        "source_url": "https://www.openstreetmap.org/relation/9050227",
+        "source_note": "OpenStreetMap relation 9050227 (site=piste, name \"Obersaxen\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9050227,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9050227",
+          "title": "OpenStreetMap relation 9050227 (Obersaxen)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.7256&lon=9.1346&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
       "id": "ovronnaz",
       "name": "Ovronnaz",
       "canton": "VS",
@@ -729,6 +2480,274 @@ window.PISTETOURING_ATLAS = {
         }
       ],
       "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort. The coordinate is the OpenStreetMap place returned by the cited Nominatim search (village, municipality, or station), not a piste-site centre. No site=piste relation from the 2026-11-28 Overpass extract was tied to this record, so no ascent line is linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "parsenn",
+      "name": "Parsenn",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.8603915,
+        "lon": 9.8318863,
+        "source_url": "https://www.openstreetmap.org/relation/5974629",
+        "source_note": "OpenStreetMap relation 5974629 (site=piste, name \"Parsenn\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 5974629,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/5974629",
+          "title": "OpenStreetMap relation 5974629 (Parsenn)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.8604&lon=9.8319&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "pizol",
+      "name": "Pizol",
+      "canton": "SG",
+      "website": "https://pizol.com/winter/skitouren/",
+      "coordinates": {
+        "lat": 47.0039673,
+        "lon": 9.4418749,
+        "source_url": "https://www.openstreetmap.org/relation/9051527",
+        "source_note": "OpenStreetMap relation 9051527 (site=piste, name \"Pizol\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "A daytime ski-tour piste runs from Pardiel to Laufböden and is open during Pizolbahn operating hours, and closed at night for grooming. Separately, marked piste 6 Furt–Gaffia is open to ski tourers on Friday evening from 18:00 to 21:00 as far as the Mugghütte.",
+      "allowed_hours": "Day piste: during Pizolbahn operating hours, Pardiel to Laufböden, closed at night. Friday night: piste 6 Furt–Gaffia, 18:00–21:00, then closed. Last piste check stated as 21:30.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "friday",
+          "start_time": "18:00",
+          "end_time": "21:00",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "Marked piste 6 Furt–Gaffia is open on Friday evening from 18:00 to 21:00 as far as the Mugghütte (1,833 m). It is then closed for grooming. The page states a last piste check at 21:30 and does not publish a season start or end.",
+          "source_url": "https://pizol.com/wanderwege/nacht-skitouren-piste/"
+        }
+      ],
+      "osm_site_relation_id": 9051527,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9051527",
+          "title": "OpenStreetMap relation 9051527 (Pizol)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=47.004&lon=9.4419&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://pizol.com/wanderwege/tages-skitouren-piste/",
+          "title": "Tages-Skitouren Piste | Pizol",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "allowed",
+            "hours"
+          ]
+        },
+        {
+          "url": "https://pizol.com/wanderwege/nacht-skitouren-piste/",
+          "title": "Nacht-Skitouren Piste | Pizol",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        },
+        {
+          "url": "https://pizol.com/winter/skitouren/",
+          "title": "Skitouren | Pizol",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name"
+          ]
+        }
+      ],
+      "notes": "Both pages say a Tourenkarte is offered for ski tourers, and the night page says tour cards are no longer sold in Wangs from avalanche danger level 3. Neither page says the card is mandatory, so the fee stays unknown. The night piste was marked closed on the page opened 2026-11-28; the Friday rule is still what the page describes. Descent from the day piste is via Zanuz, Tritt, or See-Egg. Address on the page: Pizolbahnen AG, Loisstrasse 50, 7310 Bad Ragaz.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "rathvel",
+      "name": "Rathvel",
+      "canton": "FR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.5422888,
+        "lon": 6.9713155,
+        "source_url": "https://www.openstreetmap.org/relation/9364490",
+        "source_note": "OpenStreetMap relation 9364490 (site=piste, name \"Rathvel\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. The whole Rathvel ski area is listed on Thursday from 17:00 to 22:00. Other evenings are not allowed. Daytime use is something the page says tourers should avoid.",
+      "allowed_hours": "Thursday 17:00–22:00 for the whole ski area, in the programme labelled winter 2025/2026.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "thursday",
+          "start_time": "17:00",
+          "end_time": "22:00",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Thursday 17:00–22:00 for the whole ski area. Other evenings are stated as not allowed.",
+          "source_url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/"
+        }
+      ],
+      "osm_site_relation_id": 9364490,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9364490",
+          "title": "OpenStreetMap relation 9364490 (Rathvel)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.5423&lon=6.9713&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/",
+          "title": "Abendliches Skitourenfahren in den Voralpen | La Gruyère",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "A fee is not stated on the La Gruyère page. The OpenStreetMap site name is Rathvel.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "rigi",
+      "name": "Rigi",
+      "canton": "LU",
+      "website": null,
+      "coordinates": {
+        "lat": 47.044641,
+        "lon": 8.4687338,
+        "source_url": "https://www.openstreetmap.org/relation/14360199",
+        "source_note": "OpenStreetMap relation 14360199 (site=piste, name \"Rigi\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 14360199,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/14360199",
+          "title": "OpenStreetMap relation 14360199 (Rigi)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=47.0446&lon=8.4687&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. Nominatim places this site centre in Lucerne. The record does not claim the whole Rigi area lies in one canton.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "rochers-de-naye",
+      "name": "Rochers-de-Naye",
+      "canton": "VD",
+      "website": null,
+      "coordinates": {
+        "lat": 46.4413735,
+        "lon": 6.9617301,
+        "source_url": "https://www.openstreetmap.org/relation/9364492",
+        "source_note": "OpenStreetMap relation 9364492 (site=piste, name \"Rochers-de-Naye\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9364492,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9364492",
+          "title": "OpenStreetMap relation 9364492 (Rochers-de-Naye)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.4414&lon=6.9617&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
       "last_verified": "2026-11-28"
     },
     {
@@ -811,6 +2830,399 @@ window.PISTETOURING_ATLAS = {
         }
       ],
       "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. The national guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "sainte-croix",
+      "name": "Sainte-Croix - Les rasses",
+      "canton": "VD",
+      "website": null,
+      "coordinates": {
+        "lat": 46.8575172,
+        "lon": 6.5952784,
+        "source_url": "https://www.openstreetmap.org/relation/2899124",
+        "source_note": "OpenStreetMap relation 2899124 (site=piste, name \"Sainte-Croix - Les rasses\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 2899124,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/2899124",
+          "title": "OpenStreetMap relation 2899124 (Sainte-Croix - Les rasses)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.8575&lon=6.5953&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Sainte-Croix - Les rasses.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "samnaun",
+      "name": "Samnaun",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.9442417,
+        "lon": 10.3600844,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Samnaun&format=jsonv2&countrycodes=ch&limit=1&addressdetails=1",
+        "source_note": "Nominatim search for Samnaun on 2026-11-28 returned OpenStreetMap relation 1684151 (administrative) in Grisons. This is the municipality centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Samnaun&format=jsonv2&countrycodes=ch&limit=1&addressdetails=1",
+          "title": "Nominatim search for Samnaun",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "coordinates"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site=piste relation named Silvretta Arena Ischgl/Samnaun has its centre in Tyrol in the same extract, so that centre was not used as a Swiss coordinate and its ways were not linked to this record.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "sattel-hochstuckli",
+      "name": "Sattel-Hochstuckli",
+      "canton": "SZ",
+      "website": null,
+      "coordinates": {
+        "lat": 47.0682051,
+        "lon": 8.6516054,
+        "source_url": "https://www.openstreetmap.org/relation/9080780",
+        "source_note": "OpenStreetMap relation 9080780 (site=piste, name \"Sattel-Hochstuckli\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9080780,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9080780",
+          "title": "OpenStreetMap relation 9080780 (Sattel-Hochstuckli)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=47.0682&lon=8.6516&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "savognin",
+      "name": "Savognin",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.5652384,
+        "lon": 9.5701353,
+        "source_url": "https://www.openstreetmap.org/relation/6720604",
+        "source_note": "OpenStreetMap relation 6720604 (site=piste, name \"Savognin\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 6720604,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/6720604",
+          "title": "OpenStreetMap relation 6720604 (Savognin)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.5652&lon=9.5701&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "schwarzsee",
+      "name": "Schwarzsee",
+      "canton": "FR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.6582926,
+        "lon": 7.3025768,
+        "source_url": "https://www.openstreetmap.org/relation/9363436",
+        "source_note": "OpenStreetMap relation 9363436 (site=piste, name \"Schwarzsee\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "restricted",
+      "allowed_summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Schwarzsee, Riggisalp blue and red pistes, is listed on Monday from 17:00 to 21:30. Other evenings are not allowed. Daytime use is something the page says tourers should avoid.",
+      "allowed_hours": "Monday 17:00–21:30 on the Riggisalp blue and red pistes, in the programme labelled winter 2025/2026.",
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [
+        {
+          "date": null,
+          "weekday": "monday",
+          "start_time": "17:00",
+          "end_time": "21:30",
+          "valid_from": null,
+          "valid_until": null,
+          "summary": "La Gruyère Tourisme titles this schedule \"Programm für Winter 2025/2026\". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Monday 17:00–21:30 on the Riggisalp blue and red pistes. Other evenings are stated as not allowed.",
+          "source_url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/"
+        }
+      ],
+      "osm_site_relation_id": 9363436,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9363436",
+          "title": "OpenStreetMap relation 9363436 (Schwarzsee)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.6583&lon=7.3026&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/",
+          "title": "Abendliches Skitourenfahren in den Voralpen | La Gruyère",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "canton",
+            "allowed",
+            "hours",
+            "tour_nights"
+          ]
+        }
+      ],
+      "notes": "A fee is not stated. The OpenStreetMap site name is Schwarzsee.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "scuol",
+      "name": "Scuol Motta Naluns",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.8195879,
+        "lon": 10.2894448,
+        "source_url": "https://www.openstreetmap.org/relation/3498298",
+        "source_note": "OpenStreetMap relation 3498298 (site=piste, name \"Scuol Motta Naluns\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 3498298,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/3498298",
+          "title": "OpenStreetMap relation 3498298 (Scuol Motta Naluns)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.8196&lon=10.2894&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.bergbahnen-scuol.ch/de/winter/skigebiet-scuol-motta-naluns",
+          "title": "Skigebiet Scuol Motta Naluns",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The OpenStreetMap site name is Scuol Motta Naluns. The winter area page describes downhill pistes and a night-sledding run. A menu label names an event about night sledding and ski tours in Ftan without stating a piste-uphill rule, so that label is not stored as a rule.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "soerenberg",
+      "name": "Sörenberg",
+      "canton": "LU",
+      "website": null,
+      "coordinates": {
+        "lat": 46.8086289,
+        "lon": 8.0343918,
+        "source_url": "https://www.openstreetmap.org/relation/5637888",
+        "source_note": "OpenStreetMap relation 5637888 (site=piste, name \"Sörenberg\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 5637888,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/5637888",
+          "title": "OpenStreetMap relation 5637888 (Sörenberg)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.8086&lon=8.0344&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "stoos",
+      "name": "Stoos",
+      "canton": "SZ",
+      "website": null,
+      "coordinates": {
+        "lat": 46.9734171,
+        "lon": 8.6593219,
+        "source_url": "https://www.openstreetmap.org/relation/5998395",
+        "source_note": "OpenStreetMap relation 5998395 (site=piste, name \"Stoos\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 5998395,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/5998395",
+          "title": "OpenStreetMap relation 5998395 (Stoos)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.9734&lon=8.6593&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "vals",
+      "name": "Vals",
+      "canton": "GR",
+      "website": null,
+      "coordinates": {
+        "lat": 46.60176,
+        "lon": 9.1354347,
+        "source_url": "https://www.openstreetmap.org/relation/9051528",
+        "source_note": "OpenStreetMap relation 9051528 (site=piste, name \"Vals\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 9051528,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/9051528",
+          "title": "OpenStreetMap relation 9051528 (Vals)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.6018&lon=9.1354&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
       "last_verified": "2026-11-28"
     },
     {
@@ -1004,6 +3416,96 @@ window.PISTETOURING_ATLAS = {
         }
       ],
       "notes": "The coordinate is the Veysonnaz municipality centroid from Nominatim, because the 2026-11-28 site=piste extract had no separate Veysonnaz relation to link. Ascent lines are therefore not attached. The 21:30 time on the source page is the restaurant closing time, not a piste closing time.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "villars",
+      "name": "Villars-sur-Ollon",
+      "canton": "VD",
+      "website": "https://www.tvgd.ch/de-DE/skitouren/",
+      "coordinates": {
+        "lat": 46.2977636,
+        "lon": 7.055331,
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Villars-sur-Ollon&format=jsonv2&countrycodes=ch&limit=3",
+        "source_note": "Nominatim search for Villars-sur-Ollon on 2026-11-28 returned OpenStreetMap node 281289971 (village). This is the village centroid, not a piste-site centre.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": null,
+      "sources": [
+        {
+          "url": "https://nominatim.openstreetmap.org/search?q=Villars-sur-Ollon&format=jsonv2&countrycodes=ch&limit=3",
+          "title": "Nominatim search \"Villars-sur-Ollon\"",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=46.2977636&lon=7.055331&format=jsonv2",
+          "title": "Nominatim reverse geocode of that place",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        },
+        {
+          "url": "https://www.tvgd.ch/de-DE/skitouren/",
+          "title": "Skitouren | Télé-Villars-Gryon-Diablerets",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The lift-company page, address Avenue centrale 120, 1884 Villars-sur-Ollon, says pistes are closed outside operating hours because of winch grooming and avalanche control, and it has a heading for night ski tours. The text retrieved on 2026-11-28 did not include a weekday or clock times, so no tour night is stored. No site=piste relation was linked.",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "id": "wildhaus",
+      "name": "Wildhaus",
+      "canton": "SG",
+      "website": null,
+      "coordinates": {
+        "lat": 47.1800831,
+        "lon": 9.3485914,
+        "source_url": "https://www.openstreetmap.org/relation/12018854",
+        "source_note": "OpenStreetMap relation 12018854 (site=piste, name \"Wildhaus\"). Centre retrieved via the Overpass API on 2026-11-28.",
+        "license": "ODbL"
+      },
+      "allowed": "unknown",
+      "allowed_summary": null,
+      "allowed_hours": null,
+      "fee": "unknown",
+      "fee_summary": null,
+      "tour_nights": [],
+      "osm_site_relation_id": 12018854,
+      "sources": [
+        {
+          "url": "https://www.openstreetmap.org/relation/12018854",
+          "title": "OpenStreetMap relation 12018854 (Wildhaus)",
+          "accessed": "2026-11-28",
+          "supports": [
+            "name",
+            "coordinates"
+          ]
+        },
+        {
+          "url": "https://nominatim.openstreetmap.org/reverse?lat=47.1801&lon=9.3486&format=jsonv2",
+          "title": "Nominatim reverse geocode of the mapped site centre",
+          "accessed": "2026-11-28",
+          "supports": [
+            "canton"
+          ]
+        }
+      ],
+      "notes": "No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.",
       "last_verified": "2026-11-28"
     },
     {
@@ -13674,7 +16176,9 @@ window.PISTETOURING_ATLAS = {
           "osm_type": "way",
           "osm_id": 55888117,
           "name": "Gletscherabfahrt",
-          "resort_ids": [],
+          "resort_ids": [
+            "diavolezza"
+          ],
           "license": "ODbL"
         }
       },
@@ -17363,7 +19867,9 @@ window.PISTETOURING_ATLAS = {
           "osm_type": "way",
           "osm_id": 103548288,
           "name": "Stützalp",
-          "resort_ids": [],
+          "resort_ids": [
+            "parsenn"
+          ],
           "license": "ODbL"
         }
       },

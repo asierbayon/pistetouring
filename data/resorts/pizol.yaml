@@ -1,0 +1,59 @@
+id: pizol
+name: Pizol
+canton: SG
+website: https://pizol.com/winter/skitouren/
+coordinates:
+  lat: 47.0039673
+  lon: 9.4418749
+  source_url: https://www.openstreetmap.org/relation/9051527
+  source_note: OpenStreetMap relation 9051527 (site=piste, name "Pizol"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: restricted
+allowed_summary: A daytime ski-tour piste runs from Pardiel to Laufböden and is open during Pizolbahn operating hours, and closed at night for grooming. Separately, marked piste 6 Furt–Gaffia is open to ski tourers on Friday evening from 18:00 to 21:00 as far as the Mugghütte.
+allowed_hours: "Day piste: during Pizolbahn operating hours, Pardiel to Laufböden, closed at night. Friday night: piste 6 Furt–Gaffia, 18:00–21:00, then closed. Last piste check stated as 21:30."
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: friday
+    start_time: 18:00
+    end_time: 21:00
+    valid_from: null
+    valid_until: null
+    summary: Marked piste 6 Furt–Gaffia is open on Friday evening from 18:00 to 21:00 as far as the Mugghütte (1,833 m). It is then closed for grooming. The page states a last piste check at 21:30 and does not publish a season start or end.
+    source_url: https://pizol.com/wanderwege/nacht-skitouren-piste/
+osm_site_relation_id: 9051527
+sources:
+  - url: https://www.openstreetmap.org/relation/9051527
+    title: OpenStreetMap relation 9051527 (Pizol)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=47.004&lon=9.4419&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://pizol.com/wanderwege/tages-skitouren-piste/
+    title: Tages-Skitouren Piste | Pizol
+    accessed: 2026-11-28
+    supports:
+      - name
+      - allowed
+      - hours
+  - url: https://pizol.com/wanderwege/nacht-skitouren-piste/
+    title: Nacht-Skitouren Piste | Pizol
+    accessed: 2026-11-28
+    supports:
+      - name
+      - allowed
+      - hours
+      - tour_nights
+  - url: https://pizol.com/winter/skitouren/
+    title: Skitouren | Pizol
+    accessed: 2026-11-28
+    supports:
+      - name
+notes: "Both pages say a Tourenkarte is offered for ski tourers, and the night page says tour cards are no longer sold in Wangs from avalanche danger level 3. Neither page says the card is mandatory, so the fee stays unknown. The night piste was marked closed on the page opened 2026-11-28; the Friday rule is still what the page describes. Descent from the day piste is via Zanuz, Tritt, or See-Egg. Address on the page: Pizolbahnen AG, Loisstrasse 50, 7310 Bad Ragaz."
+last_verified: 2026-11-28

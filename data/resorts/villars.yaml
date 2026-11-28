@@ -1,0 +1,36 @@
+id: villars
+name: Villars-sur-Ollon
+canton: VD
+website: https://www.tvgd.ch/de-DE/skitouren/
+coordinates:
+  lat: 46.2977636
+  lon: 7.055331
+  source_url: https://nominatim.openstreetmap.org/search?q=Villars-sur-Ollon&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for Villars-sur-Ollon on 2026-11-28 returned OpenStreetMap node 281289971 (village). This is the village centroid, not a piste-site centre.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Villars-sur-Ollon&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "Villars-sur-Ollon"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.2977636&lon=7.055331&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.tvgd.ch/de-DE/skitouren/
+    title: Skitouren | Télé-Villars-Gryon-Diablerets
+    accessed: 2026-11-28
+    supports:
+      - name
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. The lift-company page, address Avenue centrale 120, 1884 Villars-sur-Ollon, says pistes are closed outside operating hours because of winch grooming and avalanche control, and it has a heading for night ski tours. The text retrieved on 2026-11-28 did not include a weekday or clock times, so no tour night is stored. No site=piste relation was linked.
+last_verified: 2026-11-28

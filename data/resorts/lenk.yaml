@@ -1,0 +1,31 @@
+id: lenk
+name: Lenk im Simmental
+canton: BE
+website: null
+coordinates:
+  lat: 46.4579692
+  lon: 7.4437345
+  source_url: https://nominatim.openstreetmap.org/search?q=Lenk+im+Simmental&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for Lenk im Simmental on 2026-11-28 returned OpenStreetMap node 8131826725 (station). This is a station centroid, not a piste-site centre.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Lenk+im+Simmental&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "Lenk im Simmental"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.4579692&lon=7.4437345&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. No site=piste relation was linked.
+last_verified: 2026-11-28

@@ -1,0 +1,36 @@
+id: engelberg
+name: Engelberg Titlis
+canton: NW
+website: null
+coordinates:
+  lat: 46.7934512
+  lon: 8.4003681
+  source_url: https://www.openstreetmap.org/relation/9202820
+  source_note: OpenStreetMap relation 9202820 (site=piste, name "Engelberg Titlis"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: 9202820
+sources:
+  - url: https://www.openstreetmap.org/relation/9202820
+    title: OpenStreetMap relation 9202820 (Engelberg Titlis)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.7935&lon=8.4004&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.engelberg.ch/winter/skitouren-freeride/
+    title: Freeride und Skitouren in Engelberg
+    accessed: 2026-11-28
+    supports:
+      - name
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. Nominatim places this site centre in Nidwalden. The Engelberg page opened the same day describes off-piste freeride and hut-to-hut tours, not an uphill-on-piste rule.
+last_verified: 2026-11-28

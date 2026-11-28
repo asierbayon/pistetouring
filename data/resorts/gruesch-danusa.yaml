@@ -1,0 +1,47 @@
+id: gruesch-danusa
+name: Grüsch-Danusa
+canton: GR
+website: https://www.gruesch-danusa.ch/skitouren
+coordinates:
+  lat: 46.9575467
+  lon: 9.6399625
+  source_url: https://www.openstreetmap.org/relation/9052147
+  source_note: OpenStreetMap relation 9052147 (site=piste, name "Grüsch-Danusa"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: restricted
+allowed_summary: During the winter season, secured pistes 4 and 10 may be used for ascent and descent on Thursday evenings from 17:00 to 21:00. On those evenings the other pistes are closed from 16:40 or 17:00 because of grooming. A general daytime rule is not stated.
+allowed_hours: Thursday 17:00–21:00 on pistes 4 and 10. On those evenings other pistes close from 16:40 or 17:00.
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: thursday
+    start_time: 17:00
+    end_time: 21:00
+    valid_from: null
+    valid_until: null
+    summary: Thursday 17:00–21:00 on secured pistes 4 and 10, from the valley station in Grüsch or from Cavadura, up to Schwänzelegg. The page does not publish the Thursday night's season start or end. The bergrestaurant is closed in the evening. Pistes are not lit.
+    source_url: https://www.gruesch-danusa.ch/skitouren
+osm_site_relation_id: 9052147
+sources:
+  - url: https://www.openstreetmap.org/relation/9052147
+    title: OpenStreetMap relation 9052147 (Grüsch-Danusa)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.9575&lon=9.64&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.gruesch-danusa.ch/skitouren
+    title: Skitouren - Grüsch Danusa
+    accessed: 2026-11-28
+    supports:
+      - name
+      - allowed
+      - hours
+      - tour_nights
+notes: A status widget on the page says the offer is closed and opens on 7 January 2027. The widget is not explicitly tied to the Thursday night in the prose, so 7 January 2027 is not stored as valid_from. A fee is not stated. The page calls this a piste ski tour in Graubünden.
+last_verified: 2026-11-28

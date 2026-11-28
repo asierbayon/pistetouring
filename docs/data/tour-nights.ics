@@ -43,6 +43,29 @@ DTEND;TZID=Europe/Zurich:20261223T220000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270317T210000Z
 END:VEVENT
 BEGIN:VEVENT
+UID:arosa-lenzerheide-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Arosa Lenzerheide: Every Tuesday from 22 December 2026 through 2 Ma
+ rch 2027\, starting at 16:00 and listed as lasting 5 hours\, on the marked
+  route from Fadail to Piz Scalottas. A headlamp is required. The page says
+  the event can be cancelled in the winter sports report. An end clock time
+  of 21:00 is not printed on this page.
+DESCRIPTION:Every Tuesday from 22 December 2026 through 2 March 2027\, star
+ ting at 16:00 and listed as lasting 5 hours\, on the marked route from Fad
+ ail to Piz Scalottas. A headlamp is required. The page says the event can 
+ be cancelled in the winter sports report. An end clock time of 21:00 is no
+ t printed on this page.\nSource: https://arosalenzerheide.swiss/de/Skigebi
+ et/Bergerlebnisse/Winterbergerlebnisse/Skitouren-Abend-am-Scalottas_ed_249
+ 63274
+URL:https://arosalenzerheide.swiss/de/Skigebiet/Bergerlebnisse/Winterberger
+ lebnisse/Skitouren-Abend-am-Scalottas_ed_24963274
+LOCATION:Arosa Lenzerheide
+CATEGORIES:TOUR-NIGHT
+GEO:46.7522834;9.5927036
+DTSTART;TZID=Europe/Zurich:20261222T160000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270302T225900Z
+END:VEVENT
+BEGIN:VEVENT
 UID:champex-lac-00@pistetouring.ch
 DTSTAMP:20261128T000000Z
 SUMMARY:Champex-Lac: Every Thursday evening. The page names Restaurant La B
@@ -61,6 +84,221 @@ CATEGORIES:TOUR-NIGHT
 GEO:46.0305776;7.1168165
 DTSTART;VALUE=DATE:20261203
 RRULE:FREQ=WEEKLY;BYDAY=TH
+END:VEVENT
+BEGIN:VEVENT
+UID:flumserberg-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Flumserberg: Spiga pistes 1 and 1a\, Tannenheim via Spiga to Prodka
+ mm\, are open on Thursday until 21:00. The page does not state a clock tim
+ e when the Thursday night opening starts\, or a season start or end. Other
+  pistes are closed from 17:00.
+DESCRIPTION:Spiga pistes 1 and 1a\, Tannenheim via Spiga to Prodkamm\, are 
+ open on Thursday until 21:00. The page does not state a clock time when th
+ e Thursday night opening starts\, or a season start or end. Other pistes a
+ re closed from 17:00.\nSource: https://www.flumserberg.ch/skitouren\nThe s
+ ource does not publish a season start. The first calendar date is the reco
+ rd verification date\, or the next matching weekday\, not an announced ope
+ ning day.\nThe source does not publish a season end\, so this weekly rule 
+ has no UNTIL.\nThe source states an end time of 21:00 and no start time.
+URL:https://www.flumserberg.ch/skitouren
+LOCATION:Flumserberg
+CATEGORIES:TOUR-NIGHT
+GEO:47.0860593;9.2686924
+DTSTART;VALUE=DATE:20261203
+RRULE:FREQ=WEEKLY;BYDAY=TH
+END:VEVENT
+BEGIN:VEVENT
+UID:gruesch-danusa-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Grüsch-Danusa: Thursday 17:00–21:00 on secured pistes 4 and 10\,
+  from the valley station in Grüsch or from Cavadura\, up to Schwänzelegg
+ . The page does not publish the Thursday night's season start or end. The 
+ bergrestaurant is closed in the evening. Pistes are not lit.
+DESCRIPTION:Thursday 17:00–21:00 on secured pistes 4 and 10\, from the va
+ lley station in Grüsch or from Cavadura\, up to Schwänzelegg. The page d
+ oes not publish the Thursday night's season start or end. The bergrestaura
+ nt is closed in the evening. Pistes are not lit.\nSource: https://www.grue
+ sch-danusa.ch/skitouren\nThe source does not publish a season start. The f
+ irst calendar date is the record verification date\, or the next matching 
+ weekday\, not an announced opening day.\nThe source does not publish a sea
+ son end\, so this weekly rule has no UNTIL.
+URL:https://www.gruesch-danusa.ch/skitouren
+LOCATION:Grüsch-Danusa
+CATEGORIES:TOUR-NIGHT
+GEO:46.9575467;9.6399625
+DTSTART;TZID=Europe/Zurich:20261203T170000
+DTEND;TZID=Europe/Zurich:20261203T210000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+END:VEVENT
+BEGIN:VEVENT
+UID:jaun-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Jaun-Gastlosen: La Gruyère Tourisme titles this schedule "Programm
+  für Winter 2025/2026". Opened on 2026-11-28\, the page does not give cal
+ endar dates or a 2026/27 programme. Tuesday 17:00–22:00 on pistes 5\, 12
+ \, and 11. Other evenings are stated as not allowed.
+DESCRIPTION:La Gruyère Tourisme titles this schedule "Programm für Winter
+  2025/2026". Opened on 2026-11-28\, the page does not give calendar dates 
+ or a 2026/27 programme. Tuesday 17:00–22:00 on pistes 5\, 12\, and 11. O
+ ther evenings are stated as not allowed.\nSource: https://fribourg.ch/de/l
+ a-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-reg
+ ion/\nThe source does not publish a season start. The first calendar date 
+ is the record verification date\, or the next matching weekday\, not an an
+ nounced opening day.\nThe source does not publish a season end\, so this w
+ eekly rule has no UNTIL.
+URL:https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skit
+ ourenfahren-in-fribourg-region/
+LOCATION:Jaun-Gastlosen
+CATEGORIES:TOUR-NIGHT
+GEO:46.602402;7.2866523
+DTSTART;TZID=Europe/Zurich:20261201T170000
+DTEND;TZID=Europe/Zurich:20261201T220000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+END:VEVENT
+BEGIN:VEVENT
+UID:la-berra-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:La Berra: La Gruyère Tourisme titles this schedule "Programm für 
+ Winter 2025/2026". Opened on 2026-11-28\, the page does not give calendar 
+ dates or a 2026/27 programme. On this weekday\, Le Brand–La Gormanda is 
+ listed from 17:00 to 22:30. Other evenings are stated as not allowed. Dayt
+ ime presence on pistes is described as something tourers should avoid\, no
+ t as a separate ban with hours.
+DESCRIPTION:La Gruyère Tourisme titles this schedule "Programm für Winter
+  2025/2026". Opened on 2026-11-28\, the page does not give calendar dates 
+ or a 2026/27 programme. On this weekday\, Le Brand–La Gormanda is listed
+  from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime pr
+ esence on pistes is described as something tourers should avoid\, not as a
+  separate ban with hours.\nSource: https://fribourg.ch/de/la-gruyere/outdo
+ or-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/\nThe sourc
+ e does not publish a season start. The first calendar date is the record v
+ erification date\, or the next matching weekday\, not an announced opening
+  day.\nThe source does not publish a season end\, so this weekly rule has 
+ no UNTIL.
+URL:https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skit
+ ourenfahren-in-fribourg-region/
+LOCATION:La Berra
+CATEGORIES:TOUR-NIGHT
+GEO:46.6783516;7.1675811
+DTSTART;TZID=Europe/Zurich:20261130T170000
+DTEND;TZID=Europe/Zurich:20261130T223000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+END:VEVENT
+BEGIN:VEVENT
+UID:la-berra-01@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:La Berra: La Gruyère Tourisme titles this schedule "Programm für 
+ Winter 2025/2026". Opened on 2026-11-28\, the page does not give calendar 
+ dates or a 2026/27 programme. On this weekday\, Le Brand–La Gormanda is 
+ listed from 17:00 to 22:30. Other evenings are stated as not allowed. Dayt
+ ime presence on pistes is described as something tourers should avoid\, no
+ t as a separate ban with hours.
+DESCRIPTION:La Gruyère Tourisme titles this schedule "Programm für Winter
+  2025/2026". Opened on 2026-11-28\, the page does not give calendar dates 
+ or a 2026/27 programme. On this weekday\, Le Brand–La Gormanda is listed
+  from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime pr
+ esence on pistes is described as something tourers should avoid\, not as a
+  separate ban with hours.\nSource: https://fribourg.ch/de/la-gruyere/outdo
+ or-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/\nThe sourc
+ e does not publish a season start. The first calendar date is the record v
+ erification date\, or the next matching weekday\, not an announced opening
+  day.\nThe source does not publish a season end\, so this weekly rule has 
+ no UNTIL.
+URL:https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skit
+ ourenfahren-in-fribourg-region/
+LOCATION:La Berra
+CATEGORIES:TOUR-NIGHT
+GEO:46.6783516;7.1675811
+DTSTART;TZID=Europe/Zurich:20261201T170000
+DTEND;TZID=Europe/Zurich:20261201T223000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+END:VEVENT
+BEGIN:VEVENT
+UID:la-berra-02@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:La Berra: La Gruyère Tourisme titles this schedule "Programm für 
+ Winter 2025/2026". Opened on 2026-11-28\, the page does not give calendar 
+ dates or a 2026/27 programme. On this weekday\, Le Brand–La Gormanda is 
+ listed from 17:00 to 22:30. Other evenings are stated as not allowed. Dayt
+ ime presence on pistes is described as something tourers should avoid\, no
+ t as a separate ban with hours.
+DESCRIPTION:La Gruyère Tourisme titles this schedule "Programm für Winter
+  2025/2026". Opened on 2026-11-28\, the page does not give calendar dates 
+ or a 2026/27 programme. On this weekday\, Le Brand–La Gormanda is listed
+  from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime pr
+ esence on pistes is described as something tourers should avoid\, not as a
+  separate ban with hours.\nSource: https://fribourg.ch/de/la-gruyere/outdo
+ or-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/\nThe sourc
+ e does not publish a season start. The first calendar date is the record v
+ erification date\, or the next matching weekday\, not an announced opening
+  day.\nThe source does not publish a season end\, so this weekly rule has 
+ no UNTIL.
+URL:https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skit
+ ourenfahren-in-fribourg-region/
+LOCATION:La Berra
+CATEGORIES:TOUR-NIGHT
+GEO:46.6783516;7.1675811
+DTSTART;TZID=Europe/Zurich:20261202T170000
+DTEND;TZID=Europe/Zurich:20261202T223000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+END:VEVENT
+BEGIN:VEVENT
+UID:la-berra-03@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:La Berra: La Gruyère Tourisme titles this schedule "Programm für 
+ Winter 2025/2026". Opened on 2026-11-28\, the page does not give calendar 
+ dates or a 2026/27 programme. On this weekday\, Le Brand–La Gormanda is 
+ listed from 17:00 to 22:30. Other evenings are stated as not allowed. Dayt
+ ime presence on pistes is described as something tourers should avoid\, no
+ t as a separate ban with hours.
+DESCRIPTION:La Gruyère Tourisme titles this schedule "Programm für Winter
+  2025/2026". Opened on 2026-11-28\, the page does not give calendar dates 
+ or a 2026/27 programme. On this weekday\, Le Brand–La Gormanda is listed
+  from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime pr
+ esence on pistes is described as something tourers should avoid\, not as a
+  separate ban with hours.\nSource: https://fribourg.ch/de/la-gruyere/outdo
+ or-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/\nThe sourc
+ e does not publish a season start. The first calendar date is the record v
+ erification date\, or the next matching weekday\, not an announced opening
+  day.\nThe source does not publish a season end\, so this weekly rule has 
+ no UNTIL.
+URL:https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skit
+ ourenfahren-in-fribourg-region/
+LOCATION:La Berra
+CATEGORIES:TOUR-NIGHT
+GEO:46.6783516;7.1675811
+DTSTART;TZID=Europe/Zurich:20261203T170000
+DTEND;TZID=Europe/Zurich:20261203T223000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+END:VEVENT
+BEGIN:VEVENT
+UID:la-berra-04@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:La Berra: La Gruyère Tourisme titles this schedule "Programm für 
+ Winter 2025/2026". Opened on 2026-11-28\, the page does not give calendar 
+ dates or a 2026/27 programme. On this weekday\, Le Brand–La Gormanda is 
+ listed from 17:00 to 22:30. Other evenings are stated as not allowed. Dayt
+ ime presence on pistes is described as something tourers should avoid\, no
+ t as a separate ban with hours.
+DESCRIPTION:La Gruyère Tourisme titles this schedule "Programm für Winter
+  2025/2026". Opened on 2026-11-28\, the page does not give calendar dates 
+ or a 2026/27 programme. On this weekday\, Le Brand–La Gormanda is listed
+  from 17:00 to 22:30. Other evenings are stated as not allowed. Daytime pr
+ esence on pistes is described as something tourers should avoid\, not as a
+  separate ban with hours.\nSource: https://fribourg.ch/de/la-gruyere/outdo
+ or-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/\nThe sourc
+ e does not publish a season start. The first calendar date is the record v
+ erification date\, or the next matching weekday\, not an announced opening
+  day.\nThe source does not publish a season end\, so this weekly rule has 
+ no UNTIL.
+URL:https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skit
+ ourenfahren-in-fribourg-region/
+LOCATION:La Berra
+CATEGORIES:TOUR-NIGHT
+GEO:46.6783516;7.1675811
+DTSTART;TZID=Europe/Zurich:20261204T170000
+DTEND;TZID=Europe/Zurich:20261204T223000
+RRULE:FREQ=WEEKLY;BYDAY=FR
 END:VEVENT
 BEGIN:VEVENT
 UID:la-tzoumaz-00@pistetouring.ch
@@ -83,6 +321,56 @@ CATEGORIES:TOUR-NIGHT
 GEO:46.1444445;7.2348916
 DTSTART;VALUE=DATE:20261202
 RRULE:FREQ=WEEKLY;BYDAY=WE
+END:VEVENT
+BEGIN:VEVENT
+UID:les-paccots-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Les Paccots: La Gruyère Tourisme titles this schedule "Programm f
+ ür Winter 2025/2026". Opened on 2026-11-28\, the page does not give calen
+ dar dates or a 2026/27 programme. Wednesday 17:00–22:00 for the whole sk
+ i area. Other evenings are stated as not allowed.
+DESCRIPTION:La Gruyère Tourisme titles this schedule "Programm für Winter
+  2025/2026". Opened on 2026-11-28\, the page does not give calendar dates 
+ or a 2026/27 programme. Wednesday 17:00–22:00 for the whole ski area. Ot
+ her evenings are stated as not allowed.\nSource: https://fribourg.ch/de/la
+ -gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-regi
+ on/\nThe source does not publish a season start. The first calendar date i
+ s the record verification date\, or the next matching weekday\, not an ann
+ ounced opening day.\nThe source does not publish a season end\, so this we
+ ekly rule has no UNTIL.
+URL:https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skit
+ ourenfahren-in-fribourg-region/
+LOCATION:Les Paccots
+CATEGORIES:TOUR-NIGHT
+GEO:46.5148059;6.9482386
+DTSTART;TZID=Europe/Zurich:20261202T170000
+DTEND;TZID=Europe/Zurich:20261202T220000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+END:VEVENT
+BEGIN:VEVENT
+UID:moleson-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Moléson: La Gruyère Tourisme titles this schedule "Programm für 
+ Winter 2025/2026". Opened on 2026-11-28\, the page does not give calendar 
+ dates or a 2026/27 programme. Friday 17:00–22:30 for the whole ski area.
+  Other evenings are stated as not allowed.
+DESCRIPTION:La Gruyère Tourisme titles this schedule "Programm für Winter
+  2025/2026". Opened on 2026-11-28\, the page does not give calendar dates 
+ or a 2026/27 programme. Friday 17:00–22:30 for the whole ski area. Other
+  evenings are stated as not allowed.\nSource: https://fribourg.ch/de/la-gr
+ uyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+ \nThe source does not publish a season start. The first calendar date is t
+ he record verification date\, or the next matching weekday\, not an announ
+ ced opening day.\nThe source does not publish a season end\, so this weekl
+ y rule has no UNTIL.
+URL:https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skit
+ ourenfahren-in-fribourg-region/
+LOCATION:Moléson
+CATEGORIES:TOUR-NIGHT
+GEO:46.5545728;7.0215725
+DTSTART;TZID=Europe/Zurich:20261204T170000
+DTEND;TZID=Europe/Zurich:20261204T223000
+RRULE:FREQ=WEEKLY;BYDAY=FR
 END:VEVENT
 BEGIN:VEVENT
 UID:morgins-00@pistetouring.ch
@@ -148,6 +436,79 @@ CATEGORIES:TOUR-NIGHT
 GEO:46.1867083;7.3051008
 DTSTART;VALUE=DATE:20261202
 RRULE:FREQ=WEEKLY;BYDAY=WE
+END:VEVENT
+BEGIN:VEVENT
+UID:pizol-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Pizol: Marked piste 6 Furt–Gaffia is open on Friday evening from 
+ 18:00 to 21:00 as far as the Mugghütte (1\,833 m). It is then closed for 
+ grooming. The page states a last piste check at 21:30 and does not publish
+  a season start or end.
+DESCRIPTION:Marked piste 6 Furt–Gaffia is open on Friday evening from 18:
+ 00 to 21:00 as far as the Mugghütte (1\,833 m). It is then closed for gro
+ oming. The page states a last piste check at 21:30 and does not publish a 
+ season start or end.\nSource: https://pizol.com/wanderwege/nacht-skitouren
+ -piste/\nThe source does not publish a season start. The first calendar da
+ te is the record verification date\, or the next matching weekday\, not an
+  announced opening day.\nThe source does not publish a season end\, so thi
+ s weekly rule has no UNTIL.
+URL:https://pizol.com/wanderwege/nacht-skitouren-piste/
+LOCATION:Pizol
+CATEGORIES:TOUR-NIGHT
+GEO:47.0039673;9.4418749
+DTSTART;TZID=Europe/Zurich:20261204T180000
+DTEND;TZID=Europe/Zurich:20261204T210000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+END:VEVENT
+BEGIN:VEVENT
+UID:rathvel-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Rathvel: La Gruyère Tourisme titles this schedule "Programm für W
+ inter 2025/2026". Opened on 2026-11-28\, the page does not give calendar d
+ ates or a 2026/27 programme. Thursday 17:00–22:00 for the whole ski area
+ . Other evenings are stated as not allowed.
+DESCRIPTION:La Gruyère Tourisme titles this schedule "Programm für Winter
+  2025/2026". Opened on 2026-11-28\, the page does not give calendar dates 
+ or a 2026/27 programme. Thursday 17:00–22:00 for the whole ski area. Oth
+ er evenings are stated as not allowed.\nSource: https://fribourg.ch/de/la-
+ gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-regio
+ n/\nThe source does not publish a season start. The first calendar date is
+  the record verification date\, or the next matching weekday\, not an anno
+ unced opening day.\nThe source does not publish a season end\, so this wee
+ kly rule has no UNTIL.
+URL:https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skit
+ ourenfahren-in-fribourg-region/
+LOCATION:Rathvel
+CATEGORIES:TOUR-NIGHT
+GEO:46.5422888;6.9713155
+DTSTART;TZID=Europe/Zurich:20261203T170000
+DTEND;TZID=Europe/Zurich:20261203T220000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+END:VEVENT
+BEGIN:VEVENT
+UID:schwarzsee-00@pistetouring.ch
+DTSTAMP:20261128T000000Z
+SUMMARY:Schwarzsee: La Gruyère Tourisme titles this schedule "Programm fü
+ r Winter 2025/2026". Opened on 2026-11-28\, the page does not give calenda
+ r dates or a 2026/27 programme. Monday 17:00–21:30 on the Riggisalp blue
+  and red pistes. Other evenings are stated as not allowed.
+DESCRIPTION:La Gruyère Tourisme titles this schedule "Programm für Winter
+  2025/2026". Opened on 2026-11-28\, the page does not give calendar dates 
+ or a 2026/27 programme. Monday 17:00–21:30 on the Riggisalp blue and red
+  pistes. Other evenings are stated as not allowed.\nSource: https://fribou
+ rg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fr
+ ibourg-region/\nThe source does not publish a season start. The first cale
+ ndar date is the record verification date\, or the next matching weekday\,
+  not an announced opening day.\nThe source does not publish a season end\,
+  so this weekly rule has no UNTIL.
+URL:https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skit
+ ourenfahren-in-fribourg-region/
+LOCATION:Schwarzsee
+CATEGORIES:TOUR-NIGHT
+GEO:46.6582926;7.3025768
+DTSTART;TZID=Europe/Zurich:20261130T170000
+DTEND;TZID=Europe/Zurich:20261130T213000
+RRULE:FREQ=WEEKLY;BYDAY=MO
 END:VEVENT
 BEGIN:VEVENT
 UID:verbier-00@pistetouring.ch

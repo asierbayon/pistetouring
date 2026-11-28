@@ -1,0 +1,31 @@
+id: hoch-ybrig
+name: Hoch-Ybrig
+canton: SZ
+website: null
+coordinates:
+  lat: 47.0152798
+  lon: 8.7882846
+  source_url: https://www.openstreetmap.org/relation/8033576
+  source_note: OpenStreetMap relation 8033576 (site=piste, name "Hoch-Ybrig"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: 8033576
+sources:
+  - url: https://www.openstreetmap.org/relation/8033576
+    title: OpenStreetMap relation 8033576 (Hoch-Ybrig)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=47.0153&lon=8.7883&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort.
+last_verified: 2026-11-28

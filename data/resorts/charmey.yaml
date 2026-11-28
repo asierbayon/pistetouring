@@ -1,0 +1,37 @@
+id: charmey
+name: Charmey
+canton: FR
+website: https://www.charmey.ch/de/aktivitaeten/skitouren/
+coordinates:
+  lat: 46.628613
+  lon: 7.1963843
+  source_url: https://www.openstreetmap.org/relation/9363438
+  source_note: OpenStreetMap relation 9363438 (site=piste, name "Charmey"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: no
+allowed_summary: The resort FAQ says ski pistes are forbidden to ski tourers both during the day and in the evening, and tells people to use the marked routes instead.
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: 9363438
+sources:
+  - url: https://www.openstreetmap.org/relation/9363438
+    title: OpenStreetMap relation 9363438 (Charmey)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.6286&lon=7.1964&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://www.charmey.ch/de/aktivitaeten/skitouren/
+    title: Skitouren - Charmey
+    accessed: 2026-11-28
+    supports:
+      - name
+      - allowed
+notes: The same page says the marked routes La Scie and Vitaski are freely accessible, with an optional Twint contribution from CHF 6 for one day, CHF 10 for two days, CHF 30 for five days, or CHF 99 for a season. Those routes are described as not secured and are not ski pistes; the FAQ separates them from piste ascent. La Gruyère Tourisme still lists Charmey, Le Ganet, on several evenings in a programme labelled winter 2025/2026. That listing conflicts with the resort FAQ opened the same day, so it is not stored as a tour night. No mandatory piste fee is stated because piste ascent is forbidden.
+last_verified: 2026-11-28

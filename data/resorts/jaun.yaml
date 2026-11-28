@@ -1,0 +1,48 @@
+id: jaun
+name: Jaun-Gastlosen
+canton: FR
+website: null
+coordinates:
+  lat: 46.602402
+  lon: 7.2866523
+  source_url: https://www.openstreetmap.org/relation/4772764
+  source_note: OpenStreetMap relation 4772764 (site=piste, name "Jaun-Gastlosen Bergbahnen"). Centre retrieved via the Overpass API on 2026-11-28.
+  license: ODbL
+allowed: restricted
+allowed_summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Jaun pistes 5, 12, and 11 are listed on Tuesday from 17:00 to 22:00. Other evenings are not allowed. Daytime use is something the page says tourers should avoid.
+allowed_hours: Tuesday 17:00–22:00 on pistes 5, 12, and 11, in the programme labelled winter 2025/2026.
+fee: unknown
+fee_summary: null
+tour_nights:
+  - date: null
+    weekday: tuesday
+    start_time: 17:00
+    end_time: 22:00
+    valid_from: null
+    valid_until: null
+    summary: La Gruyère Tourisme titles this schedule "Programm für Winter 2025/2026". Opened on 2026-11-28, the page does not give calendar dates or a 2026/27 programme. Tuesday 17:00–22:00 on pistes 5, 12, and 11. Other evenings are stated as not allowed.
+    source_url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+osm_site_relation_id: 4772764
+sources:
+  - url: https://www.openstreetmap.org/relation/4772764
+    title: OpenStreetMap relation 4772764 (Jaun-Gastlosen Bergbahnen)
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.6024&lon=7.2867&format=jsonv2
+    title: Nominatim reverse geocode of the mapped site centre
+    accessed: 2026-11-28
+    supports:
+      - canton
+  - url: https://fribourg.ch/de/la-gruyere/outdoor-aktivitaeten/abendliches-skitourenfahren-in-fribourg-region/
+    title: Abendliches Skitourenfahren in den Voralpen | La Gruyère
+    accessed: 2026-11-28
+    supports:
+      - name
+      - canton
+      - allowed
+      - hours
+      - tour_nights
+notes: The OpenStreetMap site name is Jaun-Gastlosen Bergbahnen. The tourism page says Jaun. A fee is not stated.
+last_verified: 2026-11-28

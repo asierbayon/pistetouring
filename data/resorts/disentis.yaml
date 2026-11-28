@@ -1,0 +1,31 @@
+id: disentis
+name: Disentis/Mustér
+canton: GR
+website: null
+coordinates:
+  lat: 46.7051061
+  lon: 8.8552112
+  source_url: https://nominatim.openstreetmap.org/search?q=Disentis&format=jsonv2&countrycodes=ch&limit=3
+  source_note: Nominatim search for Disentis on 2026-11-28 returned OpenStreetMap node 3156558654 (station). This is a station centroid, not a piste-site centre.
+  license: ODbL
+allowed: unknown
+allowed_summary: null
+allowed_hours: null
+fee: unknown
+fee_summary: null
+tour_nights: []
+osm_site_relation_id: null
+sources:
+  - url: https://nominatim.openstreetmap.org/search?q=Disentis&format=jsonv2&countrycodes=ch&limit=3
+    title: Nominatim search "Disentis"
+    accessed: 2026-11-28
+    supports:
+      - name
+      - coordinates
+  - url: https://nominatim.openstreetmap.org/reverse?lat=46.7051061&lon=8.8552112&format=jsonv2
+    title: Nominatim reverse geocode of that place
+    accessed: 2026-11-28
+    supports:
+      - canton
+notes: No uphill-on-piste rule, hour, fee, or tour night from a resort, lift-company, canton, or destination page is recorded here. National guidance from Seilbahnen Schweiz was not copied onto this resort. No site=piste relation for Disentis was in the 2026-11-28 extract, so no ascent line is linked.
+last_verified: 2026-11-28
