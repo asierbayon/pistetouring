@@ -113,6 +113,6 @@ The site in `docs/` is static: no server, no database, no account. Open `docs/in
 
 The map filters by allowed status, whether a sourced tour night exists, and fee (`free`, `ticket`, `unknown`). All filters start selected, so unknown resorts stay visible. Clearing every box shows an empty state. Choosing a resort opens its fields, sources, and last-verified date, and draws linked ascent lines. Leaflet 1.9.4 is vendored in `docs/vendor/leaflet/` under the BSD 2-Clause license.
 
-GitHub Pages is not enabled on this repository. The token available here cannot create the Pages site (the API returned HTTP 403). To publish it: Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch `main`, folder `/docs`. After that save, GitHub serves the site at `https://asierbayon.github.io/pistetouring/`.
+GitHub Pages serves the `docs/` folder from branch `main`: Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch `main`, folder `/docs`. The site is https://asierbayon.github.io/pistetouring/.
 
 On Vercel, set the project root directory to `docs`, with no build command and no install command.
